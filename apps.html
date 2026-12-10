@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Apps | Tristonia</title>
-    <meta name="description" content="Android apps from Tristonia: an MTG binder and card scanner, a video game collection tracker, a book scanner, a block puzzle game, a decision wheel, an ADHD task breakdown app and more.">
+    <meta name="description" content="Android apps from Tristonia: a Furby collection tracker, an MTG binder and card scanner, a video game collection tracker, a vinyl record collection app, a book scanner, a block puzzle game, a Greek card game, a murder mystery party game, a decision wheel, an ADHD task breakdown app and more.">
     <link rel="canonical" href="https://tristonia.com/apps.html">
     <link rel="icon" href="assets/design/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="assets/design/favicon-32.png" sizes="32x32" type="image/png">
@@ -12,13 +12,13 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tristonia.com/apps.html">
     <meta property="og:title" content="Apps | Tristonia">
-    <meta property="og:description" content="Android apps from Tristonia: an MTG binder and card scanner, a video game collection tracker, a book scanner, a block puzzle game, a decision wheel, an ADHD task breakdown app and more.">
+    <meta property="og:description" content="Android apps from Tristonia: a Furby collection tracker, an MTG binder and card scanner, a video game collection tracker, a vinyl record collection app, a book scanner, a block puzzle game, a Greek card game, a murder mystery party game, a decision wheel, an ADHD task breakdown app and more.">
     <meta property="og:image" content="https://tristonia.com/assets/design/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Apps | Tristonia">
-    <meta name="twitter:description" content="Android apps from Tristonia: an MTG binder and card scanner, a video game collection tracker, a book scanner, a block puzzle game, a decision wheel, an ADHD task breakdown app and more.">
+    <meta name="twitter:description" content="Android apps from Tristonia: a Furby collection tracker, an MTG binder and card scanner, a video game collection tracker, a vinyl record collection app, a book scanner, a block puzzle game, a Greek card game, a murder mystery party game, a decision wheel, an ADHD task breakdown app and more.">
     <meta name="twitter:image" content="https://tristonia.com/assets/design/og-image.png">
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -381,6 +381,30 @@
         .app-feature--receipt-scanner .app-feature__tagline { color: #38bd94; }
         .app-feature--receipt-scanner .gallery-shot { aspect-ratio: 1080 / 1920; }
 
+        /* Furby Collector accent variant */
+        .app-feature--furbycollector { background: linear-gradient(160deg, rgba(122,80,230,0.10), rgba(255,201,60,0.05)); }
+        .app-feature--furbycollector .feature-item__dot { background: #8a63f0; box-shadow: 0 0 12px #8a63f0; }
+        .app-feature--furbycollector .app-feature__tagline { color: #b39bff; }
+        .app-feature--furbycollector .gallery-shot { aspect-ratio: 540 / 960; }
+
+        /* Biriba Online accent variant */
+        .app-feature--biriba { background: linear-gradient(160deg, rgba(20,80,80,0.14), rgba(232,184,74,0.05)); }
+        .app-feature--biriba .feature-item__dot { background: #3fa88f; box-shadow: 0 0 12px #3fa88f; }
+        .app-feature--biriba .app-feature__tagline { color: #e8b84a; }
+        .app-feature--biriba .gallery-shot { aspect-ratio: 540 / 1080; }
+
+        /* Vinyl Collector accent variant */
+        .app-feature--vinylcollector { background: linear-gradient(160deg, rgba(216,67,43,0.09), rgba(251,247,238,0.04)); }
+        .app-feature--vinylcollector .feature-item__dot { background: #e0583f; box-shadow: 0 0 12px #e0583f; }
+        .app-feature--vinylcollector .app-feature__tagline { color: #f0846e; }
+        .app-feature--vinylcollector .gallery-shot { aspect-ratio: 540 / 960; }
+
+        /* Last Light at Ravenwood accent variant */
+        .app-feature--ravenwood { background: linear-gradient(160deg, rgba(122,31,43,0.12), rgba(201,162,75,0.05)); }
+        .app-feature--ravenwood .feature-item__dot { background: #c9a24b; box-shadow: 0 0 12px #c9a24b; }
+        .app-feature--ravenwood .app-feature__tagline { color: #d9b65e; }
+        .app-feature--ravenwood .gallery-shot { aspect-ratio: 491 / 960; }
+
         /* Grovestead accent variant */
         .app-feature--grovestead {
             background: linear-gradient(160deg, rgba(120,190,90,0.08), rgba(120,190,255,0.05));
@@ -457,7 +481,7 @@
                 <span class="split-line" data-autoplay="true"><span>Apps with</span></span>
                 <span class="split-line" data-autoplay="true"><span><em>character.</em></span></span>
             </h1>
-            <p class="lead reveal" data-delay="3">Sixteen apps so far. Each one started as something I couldn't stop thinking about, and I kept going until I would happily use it on my own phone.</p>
+            <p class="lead reveal" data-delay="3">Twenty apps so far. Each one started as something I couldn't stop thinking about, and I kept going until I would happily use it on my own phone.</p>
             <div class="app-dock-wrap reveal" data-delay="4">
                 <nav class="app-dock" aria-label="Jump to an app"></nav>
                 <div class="app-dock-label" aria-hidden="true">Jump to an app</div>
@@ -468,6 +492,177 @@
     <!-- ===== APP FEATURES ===== -->
     <section style="padding-top: 0;">
         <div class="container">
+            <!-- ===== FURBY COLLECTOR ===== -->
+            <article id="furbycollector" class="app-feature app-feature--furbycollector reveal">
+                <div class="app-feature__top">
+                    <div class="app-feature__icon"><img loading="lazy" decoding="async" src="assets/furbycollector/icon.png" alt="Furby Collector"></div>
+                    <div>
+                        <div class="app-feature__name">Furby Collector</div>
+                        <div class="app-feature__platform">Android · Furby Collection Tracker</div>
+                    </div>
+                    <div class="app-feature__index">01 / 20</div>
+                </div>
+
+                <p class="app-feature__tagline">"Every Furby you own, on a toy-shop shelf."</p>
+
+                <p class="app-feature__desc">
+                    Furby Collector is a free, unofficial Furby collection tracker for every Furby from the 1998 originals to the newest ones. Scan the barcode on a box, take a photo, or pick from the built-in catalogue of 468 Furbys, and each one takes its place on a toy-shop shelf under its product line's sign. Keep a wishlist for the ones you're still hunting, and switch on Collector mode for rarity, a rough value guide and how much of each line you have.
+                </p>
+
+                <div class="gallery">
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/furbycollector/screenshot_shelf.png" alt="Furbys standing on a toy-shop shelf, grouped by product line"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/furbycollector/screenshot_detail.png" alt="One Furby's details, condition and notes"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/furbycollector/screenshot_catalogue.png" alt="The built-in catalogue of 468 Furbys"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/furbycollector/screenshot_wishlist.png" alt="The wishlist of Furbys still to find"></div>
+                </div>
+
+                <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
+                <div class="features-grid">
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>468 Furbys from every line since 1998, built in and searchable with no signal</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Scan the box barcode, snap a photo matched by fur colour, or search by name or model number</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Collector mode with rarity, a rough value guide, what you paid and an export</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>A wishlist for car boot sales and charity shops</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>The whole app in English, Spanish, German, French, Italian, Portuguese and Greek</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Free with no ads, no purchases and no account. Unofficial fan app, not affiliated with Hasbro</p></div>
+                </div>
+
+                <div class="app-feature__cta-row">
+                    <a href="https://play.google.com/store/apps/details?id=com.tristonia.furbycollector&hl=en" class="store-btn" target="_blank" rel="noopener noreferrer" data-magnetic data-magnetic-strength="0.15">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 1.33a1 1 0 0 1 0 1.732l-2.302 1.33-2.542-2.546 2.542-2.546zM5.864 3.658L16.8 9.99l-2.302 2.302L5.864 3.658z"/></svg>
+                        Get it on Google Play
+                    </a>
+                    <a href="furbycollector-privacy-policy.html" class="text-link">Privacy Policy</a>
+                </div>
+            </article>
+
+            <!-- ===== BIRIBA ONLINE ===== -->
+            <article id="biriba" class="app-feature app-feature--biriba reveal">
+                <div class="app-feature__top">
+                    <div class="app-feature__icon"><img loading="lazy" decoding="async" src="assets/biriba/icon.png" alt="Biriba Online"></div>
+                    <div>
+                        <div class="app-feature__name">Biriba Online</div>
+                        <div class="app-feature__platform">Android · Greek Card Game</div>
+                    </div>
+                    <div class="app-feature__index">02 / 20</div>
+                </div>
+
+                <p class="app-feature__tagline">"Biriba, the way it's played at the kafeneio."</p>
+
+                <p class="app-feature__desc">
+                    Biriba Online is the Greek card game Biriba (Μπιρίμπα), played the way it is at the kafeneio and at home. Find an opponent in seconds for a 1 v 1 or 2 v 2 quick match, set up a table for your friends with a code, or play the computer with no connection. Two decks, four jokers, runs and sets, and the race to make the first biriba, with leaderboards and a daily tournament.
+                </p>
+
+                <div class="gallery">
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/biriba/screenshot_home.png" alt="The home screen with online and offline games"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/biriba/screenshot_game.png" alt="A hand of Biriba on the green felt"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/biriba/screenshot_leaderboard.png" alt="The weekly leaderboard"></div>
+                </div>
+
+                <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
+                <div class="features-grid">
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Quick match online, 1 v 1 or 2 v 2, or a private table for friends</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Offline against the computer, with hints when you're stuck</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>The rules you know: 108 cards, two biribakia, trumps, clean and dirty biribas</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Leaderboards for all time, this week and your country, plus a daily tournament</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Large, clear cards on a calm green felt</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Free to play with ads and optional coin purchases. Coins are for play only, no real money prizes</p></div>
+                </div>
+
+                <div class="app-feature__cta-row">
+                    <a href="https://play.google.com/store/apps/details?id=com.tristonia.kozi&hl=en" class="store-btn" target="_blank" rel="noopener noreferrer" data-magnetic data-magnetic-strength="0.15">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 1.33a1 1 0 0 1 0 1.732l-2.302 1.33-2.542-2.546 2.542-2.546zM5.864 3.658L16.8 9.99l-2.302 2.302L5.864 3.658z"/></svg>
+                        Get it on Google Play
+                    </a>
+                    <a href="https://kozi-biriba.web.app/privacy/" class="text-link" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+                </div>
+            </article>
+
+            <!-- ===== VINYL COLLECTOR ===== -->
+            <article id="vinylcollector" class="app-feature app-feature--vinylcollector reveal">
+                <div class="app-feature__top">
+                    <div class="app-feature__icon"><img loading="lazy" decoding="async" src="assets/vinylcollector/icon.png" alt="Vinyl Collector"></div>
+                    <div>
+                        <div class="app-feature__name">Vinyl Collector</div>
+                        <div class="app-feature__platform">Android · Vinyl Record Collection</div>
+                    </div>
+                    <div class="app-feature__index">03 / 20</div>
+                </div>
+
+                <p class="app-feature__tagline">"Your records, in crates behind A to Z dividers."</p>
+
+                <p class="app-feature__desc">
+                    Vinyl Collector is a free vinyl record collection app for keeping track of the records you own. Search, scan the barcode or take a photo of the sleeve, pick your exact pressing, and it goes into a crate behind an A to Z divider, sleeve facing out. No barcode on an older record? Photograph the sleeve or the centre label and it reads the details on your phone. Prices are off until you want them, then every sleeve gets a sticker checked against that exact pressing.
+                </p>
+
+                <div class="gallery">
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/vinylcollector/screenshot_crates.png" alt="Records filed in crates behind A to Z dividers"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/vinylcollector/screenshot_pressing.png" alt="Checking the exact pressing against the record in your hand"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/vinylcollector/screenshot_prices.png" alt="Crates with price stickers switched on"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/vinylcollector/screenshot_add.png" alt="Adding a record by search, barcode or photo"></div>
+                </div>
+
+                <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
+                <div class="features-grid">
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>The exact pressing: label, catalogue number, country, year, runout etchings</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Scan a barcode, or photograph the sleeve or centre label for older records</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Optional prices for each record, crate and the whole collection</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Crates by A to Z, genre, format or decade, with search and sorting</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Export the whole collection as a spreadsheet</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Free with no ads, no purchases and no account. Record data from Discogs</p></div>
+                </div>
+
+                <div class="app-feature__cta-row">
+                    <a href="https://play.google.com/store/apps/details?id=com.tristonia.vinylcollector&hl=en" class="store-btn" target="_blank" rel="noopener noreferrer" data-magnetic data-magnetic-strength="0.15">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 1.33a1 1 0 0 1 0 1.732l-2.302 1.33-2.542-2.546 2.542-2.546zM5.864 3.658L16.8 9.99l-2.302 2.302L5.864 3.658z"/></svg>
+                        Get it on Google Play
+                    </a>
+                    <a href="vinylcollector-privacy-policy.html" class="text-link">Privacy Policy</a>
+                </div>
+            </article>
+
+            <!-- ===== LAST LIGHT AT RAVENWOOD ===== -->
+            <article id="ravenwood" class="app-feature app-feature--ravenwood reveal">
+                <div class="app-feature__top">
+                    <div class="app-feature__icon"><img loading="lazy" decoding="async" src="assets/ravenwood/icon.png" alt="Last Light at Ravenwood"></div>
+                    <div>
+                        <div class="app-feature__name">Last Light at Ravenwood</div>
+                        <div class="app-feature__platform">Android · Murder Mystery Party Game</div>
+                    </div>
+                    <div class="app-feature__index">04 / 20</div>
+                </div>
+
+                <p class="app-feature__tagline">"One of your guests is not who they say they are."</p>
+
+                <p class="app-feature__desc">
+                    Last Light at Ravenwood is a murder mystery party game for 4 to 12 people, a social deduction game in the spirit of Mafia and Werewolf. Learn your secret role in private, take on a party challenge together, debate, then vote out who you think the culprits are before the manor empties. Everyone plays on their own phone over the same WiFi, or you pass one phone round the table.
+                </p>
+
+                <div class="gallery">
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/ravenwood/screenshot_friends.png" alt="Hosting a game for friends on the same WiFi"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/ravenwood/screenshot_role.png" alt="Holding down to see your secret role"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/ravenwood/screenshot_mission.png" alt="A table challenge for everyone to pass"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/ravenwood/screenshot_vote.png" alt="The secret vote at the end of the round"></div>
+                </div>
+
+                <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
+                <div class="features-grid">
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>4 to 12 players, with the number of culprits set for you or adjustable</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Every player on their own phone with a four-letter room code, or pass one phone</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Twelve table challenges, dealt without repeats</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>A three-minute debate timer and a secret vote each round</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Rejoin if a phone drops out, and Play again keeps the same players</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Free with no ads and no purchases. No accounts and no servers</p></div>
+                </div>
+
+                <div class="app-feature__cta-row">
+                    <a href="https://play.google.com/store/apps/details?id=com.tristonia.lastlightatravenwood&hl=en" class="store-btn" target="_blank" rel="noopener noreferrer" data-magnetic data-magnetic-strength="0.15">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 1.33a1 1 0 0 1 0 1.732l-2.302 1.33-2.542-2.546 2.542-2.546zM5.864 3.658L16.8 9.99l-2.302 2.302L5.864 3.658z"/></svg>
+                        Get it on Google Play
+                    </a>
+                    <a href="lastlightatravenwood-privacy-policy.html" class="text-link">Privacy Policy</a>
+                </div>
+            </article>
+
             <!-- ===== MUMBLR ===== -->
             <article id="mumblr" class="app-feature app-feature--mumblr reveal">
                 <div class="app-feature__top">
@@ -476,7 +671,7 @@
                         <div class="app-feature__name">Mumblr</div>
                         <div class="app-feature__platform">Android · Offline Voice to Text · Coming soon</div>
                     </div>
-                    <div class="app-feature__index">01 / 16</div>
+                    <div class="app-feature__index">05 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your voice, turned into text, without sending a word anywhere."</p>
@@ -514,7 +709,7 @@
                         <div class="app-feature__name">Grovestead</div>
                         <div class="app-feature__platform">Android · Brain Puzzle Game</div>
                     </div>
-                    <div class="app-feature__index">02 / 16</div>
+                    <div class="app-feature__index">06 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Solve the puzzle. Grow the woodland."</p>
@@ -557,7 +752,7 @@
                         <div class="app-feature__name">Lent Out</div>
                         <div class="app-feature__platform">Android · Loan Tracker</div>
                     </div>
-                    <div class="app-feature__index">03 / 16</div>
+                    <div class="app-feature__index">07 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Remember who has your stuff."</p>
@@ -600,7 +795,7 @@
                         <div class="app-feature__name">Nine Pocket</div>
                         <div class="app-feature__platform">Android · Magic: The Gathering Binders</div>
                     </div>
-                    <div class="app-feature__index">04 / 16</div>
+                    <div class="app-feature__index">08 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Every card in a sleeved pocket, in binders you carry on your phone."</p>
@@ -642,7 +837,7 @@
                         <div class="app-feature__name">The Little Things</div>
                         <div class="app-feature__platform">Android · Mindfulness</div>
                     </div>
-                    <div class="app-feature__index">05 / 16</div>
+                    <div class="app-feature__index">09 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Meditation for people who can't sit still."</p>
@@ -684,7 +879,7 @@
                         <div class="app-feature__name">Intelligent Receipt Scanner</div>
                         <div class="app-feature__platform">Android · Receipts & Spending</div>
                     </div>
-                    <div class="app-feature__index">06 / 16</div>
+                    <div class="app-feature__index">10 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Tells you before you lose the chance to take something back."</p>
@@ -726,7 +921,7 @@
                         <div class="app-feature__name">Cartridge</div>
                         <div class="app-feature__platform">Android · Game Collection</div>
                     </div>
-                    <div class="app-feature__index">07 / 16</div>
+                    <div class="app-feature__index">11 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your game shelf, lit up like a shop."</p>
@@ -769,7 +964,7 @@
                         <div class="app-feature__name">Big Heads</div>
                         <div class="app-feature__platform">Android · Vinyl Figure Collection · Coming soon</div>
                     </div>
-                    <div class="app-feature__index">08 / 16</div>
+                    <div class="app-feature__index">12 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your vinyl figures, in a lit display cabinet."</p>
@@ -806,7 +1001,7 @@
                         <div class="app-feature__name">Jellycat Collector</div>
                         <div class="app-feature__platform">Android · Unofficial fan app · Coming soon</div>
                     </div>
-                    <div class="app-feature__index">09 / 16</div>
+                    <div class="app-feature__index">13 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your Jellycats, on a cosy cubby wall."</p>
@@ -843,7 +1038,7 @@
                         <div class="app-feature__name">Kudos Cards</div>
                         <div class="app-feature__platform">Android · Team Rewards</div>
                     </div>
-                    <div class="app-feature__index">10 / 16</div>
+                    <div class="app-feature__index">14 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Get things done. Collect the cards."</p>
@@ -886,7 +1081,7 @@
                         <div class="app-feature__name">Epafi</div>
                         <div class="app-feature__platform">Android · Keep in Touch</div>
                     </div>
-                    <div class="app-feature__index">11 / 16</div>
+                    <div class="app-feature__index">15 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"A kind little nudge to keep in touch."</p>
@@ -929,7 +1124,7 @@
                         <div class="app-feature__name">Shelfie</div>
                         <div class="app-feature__platform">Android · Book Tracker</div>
                     </div>
-                    <div class="app-feature__index">12 / 16</div>
+                    <div class="app-feature__index">16 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your bookshelf, on your phone."</p>
@@ -972,7 +1167,7 @@
                         <div class="app-feature__name">Chockablock</div>
                         <div class="app-feature__platform">Android · Block Puzzle</div>
                     </div>
-                    <div class="app-feature__index">13 / 16</div>
+                    <div class="app-feature__index">17 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"A calm 8×8 block puzzle, with no timers and it plays offline."</p>
@@ -1014,7 +1209,7 @@
                         <div class="app-feature__name">Decision Spinner</div>
                         <div class="app-feature__platform">Android · Royal Edition</div>
                     </div>
-                    <div class="app-feature__index">14 / 16</div>
+                    <div class="app-feature__index">18 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"The game-show wheel for everyday choices."</p>
@@ -1056,7 +1251,7 @@
                         <div class="app-feature__name">ShrinkRay</div>
                         <div class="app-feature__platform">Android · On-device AI</div>
                     </div>
-                    <div class="app-feature__index">15 / 16</div>
+                    <div class="app-feature__index">19 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"Big tasks, shrunk down to doable."</p>
@@ -1098,7 +1293,7 @@
                         <div class="app-feature__name">Trivia Together</div>
                         <div class="app-feature__platform">Android · Trivia Duels</div>
                     </div>
-                    <div class="app-feature__index">16 / 16</div>
+                    <div class="app-feature__index">20 / 20</div>
                 </div>
 
                 <p class="app-feature__tagline">"The 1-v-1 trivia duel you play on your own time."</p>
