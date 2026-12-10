@@ -772,10 +772,10 @@
         moonLight.position.set(25, 40, 20);
         moonLight.castShadow = true;
         moonLight.shadow.mapSize.set(low ? 1024 : 2048, low ? 1024 : 2048);
-        moonLight.shadow.camera.left = -24;
-        moonLight.shadow.camera.right = 24;
-        moonLight.shadow.camera.top = 24;
-        moonLight.shadow.camera.bottom = -24;
+        moonLight.shadow.camera.left = -30;
+        moonLight.shadow.camera.right = 30;
+        moonLight.shadow.camera.top = 30;
+        moonLight.shadow.camera.bottom = -30;
         moonLight.shadow.camera.far = 100;
         moonLight.shadow.bias = -0.001;
         moonLight.shadow.radius = 3;
@@ -824,8 +824,9 @@
         }
 
         // --- Floating Island ---
+        const ISLAND_R = 22; // grass radius; the inner road loop and pond keep their spots, the outer ring holds the newer apps
         const islandGroup = new THREE.Group();
-        islandGroup.add(smoothCyl(17, 16.5, 2.5, '#4a7c59', 0, 0, 0, { segments: 48, roughness: 0.85 }));
+        islandGroup.add(smoothCyl(22, 21.4, 2.5, '#4a7c59', 0, 0, 0, { segments: 48, roughness: 0.85 }));
         // Mottled grass so the top reads as turf, not a flat disc
         const grassTex = (() => {
             const c = document.createElement('canvas'); c.width = c.height = 512;
@@ -842,28 +843,28 @@
             t.anisotropy = 4;
             return t;
         })();
-        const turf = new THREE.Mesh(new THREE.CircleGeometry(17.2, 64), new THREE.MeshStandardMaterial({ map: grassTex, roughness: 0.92 }));
+        const turf = new THREE.Mesh(new THREE.CircleGeometry(ISLAND_R + 0.2, 72), new THREE.MeshStandardMaterial({ map: grassTex, roughness: 0.92 }));
         turf.rotation.x = -Math.PI / 2; turf.position.y = 1.452; turf.receiveShadow = true;
-        islandGroup.add(smoothCyl(17.2, 17, 0.3, '#5a9e6f', 0, 1.3, 0, { segments: 64, roughness: 0.9 }));
+        islandGroup.add(smoothCyl(ISLAND_R + 0.2, ISLAND_R, 0.3, '#5a9e6f', 0, 1.3, 0, { segments: 72, roughness: 0.9 }));
         islandGroup.add(turf);
         const rockColors = ['#8c6b50', '#7a5c42', '#6d4c3c', '#5e3f30', '#4a3225'];
         [
-            { rT: 16.5, rB: 15, h: 3, y: -2.8 },
-            { rT: 15, rB: 13, h: 3, y: -5.8 },
-            { rT: 13, rB: 10.5, h: 3.5, y: -9 },
-            { rT: 10.5, rB: 7, h: 4, y: -12.5 },
-            { rT: 7, rB: 3, h: 5, y: -16.5 },
-        ].forEach((l, i) => islandGroup.add(smoothCyl(l.rT, l.rB, l.h, rockColors[i], 0, l.y, 0, { segments: 36, roughness: 0.9 })));
+            { rT: 21.4, rB: 19.5, h: 3, y: -2.8 },
+            { rT: 19.5, rB: 16.9, h: 3.4, y: -6.0 },
+            { rT: 16.9, rB: 13.6, h: 4, y: -9.7 },
+            { rT: 13.6, rB: 9, h: 4.5, y: -13.95 },
+            { rT: 9, rB: 3.5, h: 5.5, y: -18.95 },
+        ].forEach((l, i) => islandGroup.add(smoothCyl(l.rT, l.rB, l.h, rockColors[i], 0, l.y, 0, { segments: 40, roughness: 0.9 })));
         [
-            { r: 1.2, x: 8, y: -20, z: 5 },
-            { r: 1.5, x: -10, y: -21, z: -3 },
-            { r: 1, x: -4, y: -23, z: 3 },
-            { r: 0.8, x: 12, y: -22, z: -4 },
-            { r: 1.3, x: -13, y: -24, z: 5 },
+            { r: 1.4, x: 10, y: -23, z: 6 },
+            { r: 1.8, x: -13, y: -24, z: -4 },
+            { r: 1.2, x: -5, y: -26.5, z: 4 },
+            { r: 1, x: 15, y: -25, z: -5 },
+            { r: 1.5, x: -17, y: -27.5, z: 6 },
         ].forEach(f => islandGroup.add(sphere(f.r, '#5e3f30', f.x, f.y, f.z, { roughness: 0.95 })));
         // Glowing crystals in the rock underneath
         const crystals = [];
-        [[6, -7.5, 9, '#78b4ff'], [-9, -6, 7, '#c4b5fd'], [-3, -11, -8, '#72efdd'], [9, -10, -4, '#c4b5fd'], [-7, -14, 1, '#78b4ff'], [2, -15.5, 4, '#72efdd']].forEach(([x, y, z, c], i) => {
+        [[10.2, -7.5, 13.2, '#78b4ff'], [-14.6, -6, 9.4, '#c4b5fd'], [-5, -11, -14.2, '#72efdd'], [14.3, -10, -5, '#c4b5fd'], [-12.2, -15, 1.6, '#78b4ff'], [3.0, -18.5, 5.6, '#72efdd'], [-10, -8, -14, '#72efdd'], [7, -13, -11.4, '#78b4ff']].forEach(([x, y, z, c], i) => {
             const m = new THREE.Mesh(new THREE.OctahedronGeometry(0.7 + (i % 3) * 0.25), new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 0.6, roughness: 0.35, flatShading: true }));
             m.position.set(x, y, z); m.scale.y = 1.8; m.rotation.set(i * 0.7, i * 1.3, i * 0.4);
             islandGroup.add(m); crystals.push(m);
@@ -887,8 +888,10 @@
         const riverCurve = new THREE.CatmullRomCurve3([
             new THREE.Vector3(10.2, 1.52, 8.0),  // pond outlet
             new THREE.Vector3(11.1, 1.52, 9.4),
-            new THREE.Vector3(11.6, 1.52, 10.7),
-            new THREE.Vector3(12.1, 1.52, 11.9), // island edge
+            new THREE.Vector3(11.8, 1.52, 11.0),
+            new THREE.Vector3(12.9, 1.52, 12.9),
+            new THREE.Vector3(14.6, 1.52, 14.3),
+            new THREE.Vector3(15.6, 1.52, 15.6), // island edge
         ]);
         const WF = riverCurve.getPoint(1); // waterfall origin = river meets edge
 
@@ -967,7 +970,7 @@
 
         // --- River: ribbon from pond outlet to island edge ---
         const riverGroup = new THREE.Group();
-        riverGroup.add(new THREE.Mesh(ribbonGeo(riverCurve, 1.05, 40, 1.515), waterMat()));
+        riverGroup.add(new THREE.Mesh(ribbonGeo(riverCurve, 1.05, 70, 1.515), waterMat()));
         world.add(riverGroup);
 
         // --- App landmarks: one little build per app, each one links to its card on the Apps page ---
@@ -975,6 +978,7 @@
         const landmarks = [];
         const blinkMats = [];
         const spinners = [];
+        const flickers = [];
         const glow = (c, i = 1.6) => new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: i, roughness: 0.4 });
         function add(g, geo, material, x, y, z) {
             const m = new THREE.Mesh(geo, material);
@@ -1204,6 +1208,96 @@
                 }
                 return 2.9;
             },
+            // Furby Collector: a purple toy shop with a striped awning and a big spinning top on the roof
+            furbycollector(g) {
+                const top = shop(g, 2.4, 1.5, 2, '#8a63f0', '#ffc93c', '#ffe7a3');
+                for (let i = 0; i < 6; i++) {
+                    const st = box(0.4, 0.06, 0.5, i % 2 ? '#ffc93c' : '#f7f1e3', -1.0 + i * 0.4, 1.32, 1.18, { roughness: 0.7 });
+                    st.rotation.x = 0.45; g.add(st);
+                }
+                ['#ffc93c', '#f29cb4', '#72efdd'].forEach((c, i) => g.add(sphere(0.13, c, -0.45 + i * 0.3, 0.5, 1.06, { roughness: 0.95 })));
+                const spin = new THREE.Group();
+                const shiny = { roughness: 0.35, metalness: 0.15 };
+                ['#8a63f0', '#ffc93c', '#8a63f0', '#ffc93c'].forEach((c, i) => {
+                    const r0 = [0.25, 0.62, 0.78, 0.6][i], r1 = [0.62, 0.78, 0.6, 0.1][i];
+                    spin.add(smoothCyl(r0, r1, 0.26, c, 0, 0.39 - i * 0.26, 0, { segments: 24, ...shiny }));
+                });
+                spin.add(smoothCyl(0.07, 0.07, 0.45, '#f7f1e3', 0, 0.72, 0, { segments: 10 }));
+                add(spin, new THREE.SphereGeometry(0.1, 10, 8), glow('#ffc93c', 1.4), 0, 0.98, 0).castShadow = false;
+                spin.position.set(0, top + 0.6, 0);
+                spin.rotation.z = 0.12;
+                g.add(spin);
+                spinners.push({ obj: spin, axis: 'y', speed: 2.2, bob: top + 0.6 });
+                return top + 1.7;
+            },
+            // Biriba Online: a whitewashed kafeneio with a card table out front
+            biriba(g) {
+                g.add(box(2.9, 0.14, 2.9, '#d8cfc0', 0, 0.07, 0, { roughness: 0.9 }));
+                const house = new THREE.Group();
+                const top = shop(house, 2.2, 1.4, 1.3, '#f1ece1', '#0e343c', '#e8b84a');
+                [-0.86, 0.86].forEach(x => house.add(box(0.12, 0.6, 0.04, '#0e343c', x * 0.62 + (x > 0 ? 0.1 : -0.1), 0.81, 0.67)));
+                add(house, new THREE.BoxGeometry(2.0, 0.05, 0.05), glow('#e8b84a', 1.6), 0, 1.5, 0.68).castShadow = false;
+                house.position.z = -0.7;
+                g.add(house);
+                g.add(smoothCyl(0.46, 0.46, 0.06, '#0e343c', 0, 0.66, 0.75, { segments: 20 }));
+                g.add(smoothCyl(0.05, 0.08, 0.5, '#3a3d45', 0, 0.39, 0.75, { segments: 8, metalness: 0.5 }));
+                [[-0.72, 0.75], [0.72, 0.75]].forEach(([x, z]) => {
+                    g.add(box(0.34, 0.05, 0.34, '#0e343c', x, 0.44, z));
+                    g.add(box(0.05, 0.36, 0.34, '#0e343c', x + (x > 0 ? 0.16 : -0.16), 0.64, z));
+                    g.add(box(0.04, 0.3, 0.04, '#3a3d45', x, 0.28, z));
+                });
+                [-0.2, -0.07, 0.06, 0.19].forEach((x, i) => {
+                    const card = box(0.13, 0.01, 0.18, i % 2 ? '#e8b84a' : '#f7f1e3', x, 0.7, 0.68 + (i % 2) * 0.04, { roughness: 0.6 });
+                    card.rotation.y = (i - 1.5) * 0.3; card.castShadow = false; g.add(card);
+                });
+                g.add(box(0.16, 0.08, 0.22, '#e8b84a', 0.22, 0.73, 0.95, { roughness: 0.6 }));
+                return top + 0.2;
+            },
+            // Vinyl Collector: a record shop with a giant spinning record on the roof
+            vinylcollector(g) {
+                const top = shop(g, 2.4, 1.5, 2, '#1c1a18', '#d8432b', '#ff9a6b');
+                add(g, new THREE.BoxGeometry(2.3, 0.08, 0.06), glow('#d8432b', 2.2), 0, 1.55, 1.03).castShadow = false;
+                [-0.6, -0.3, 0, 0.3, 0.6].forEach((x, i) => g.add(box(0.06, 0.34, 0.34, ['#d8432b', '#f7f1e3', '#e9c46a', '#3d5a80', '#d8432b'][i], x, 0.42, 1.25, { roughness: 0.7 })));
+                g.add(box(1.5, 0.2, 0.5, '#5a3d2e', 0, 0.32, 1.25, { roughness: 0.8 }));
+                const disc = new THREE.Group();
+                const rec = new THREE.Mesh(new THREE.CylinderGeometry(0.95, 0.95, 0.05, 40), mat('#1c1a18', { roughness: 0.25, metalness: 0.3 }));
+                rec.castShadow = true; disc.add(rec);
+                [0.55, 0.75].forEach(r => { const gr = new THREE.Mesh(new THREE.TorusGeometry(r, 0.012, 4, 40), mat('#3a3633', { roughness: 0.2 })); gr.rotation.x = Math.PI / 2; disc.add(gr); });
+                add(disc, new THREE.CylinderGeometry(0.32, 0.32, 0.06, 24), mat('#d8432b', { roughness: 0.5, emissive: '#d8432b', emissiveIntensity: 0.3 }), 0, 0, 0);
+                const holder = new THREE.Group();
+                holder.add(disc);
+                holder.rotation.x = Math.PI / 2;
+                holder.position.set(0, top + 1.05, 0);
+                g.add(holder);
+                g.add(box(0.1, 0.25, 0.1, '#3a3633', 0, top + 0.12, 0, { metalness: 0.5 }));
+                spinners.push({ obj: disc, axis: 'y', speed: 1.4 });
+                return top + 2.0;
+            },
+            // Last Light at Ravenwood: a dark manor with a tower and one lit window
+            ravenwood(g) {
+                plinth(g, 2.9, 2.2, '#3a3440');
+                const wall = '#2a2430', roof = '#7a1f2b', trim = '#c9a24b';
+                g.add(box(2.0, 2.0, 1.5, wall, -0.25, 1.22, 0, { roughness: 0.85 }));
+                const r1 = new THREE.Mesh(new THREE.ConeGeometry(1.5, 1.1, 4), mat(roof, { roughness: 0.7 }));
+                r1.rotation.y = Math.PI / 4; r1.scale.set(1, 1, 0.78); r1.position.set(-0.25, 2.77, 0); r1.castShadow = true; g.add(r1);
+                g.add(box(2.06, 0.08, 1.56, trim, -0.25, 2.24, 0, { metalness: 0.6, roughness: 0.35 }));
+                g.add(smoothCyl(0.42, 0.45, 2.8, wall, 1.0, 1.62, 0.2, { segments: 16, roughness: 0.85 }));
+                g.add(cone(0.56, 1.1, roof, 1.0, 3.57, 0.2, { segments: 16, roughness: 0.7 }));
+                g.add(smoothCyl(0.47, 0.47, 0.08, trim, 1.0, 3.0, 0.2, { segments: 16, metalness: 0.6, roughness: 0.35 }));
+                const dark = mat('#15121a', { roughness: 0.4 });
+                [[-0.85, 1.75], [-0.25, 1.75], [-0.85, 0.85], [0.35, 0.85]].forEach(([x, y]) => add(g, new THREE.PlaneGeometry(0.32, 0.46), dark, x, y, 0.76));
+                const lit = glow('#ffcf7a', 1.8);
+                flickers.push(lit);
+                add(g, new THREE.PlaneGeometry(0.32, 0.46), lit, 0.35, 1.75, 0.76).castShadow = false;
+                add(g, new THREE.PlaneGeometry(0.4, 0.7), mat('#3a1a22'), -0.25, 0.57, 0.76);
+                g.add(box(0.6, 0.06, 0.06, trim, -0.25, 0.95, 0.77, { metalness: 0.6, roughness: 0.35 }));
+                g.add(smoothCyl(0.05, 0.09, 1.4, '#2b2420', -1.25, 0.92, 0.75, { segments: 6 }));
+                [[-0.25, 0.5], [0.25, -0.6]].forEach(([dx, rz]) => {
+                    const br = smoothCyl(0.025, 0.04, 0.6, '#2b2420', -1.25 + dx, 1.65, 0.75, { segments: 5 });
+                    br.rotation.z = rz; g.add(br);
+                });
+                return 4.1;
+            },
             // Mumblr: a studio microphone with sound rings rippling off it
             mumblr(g) {
                 plinth(g, 1.8, 1.8, '#2a2450');
@@ -1281,6 +1375,11 @@
             { id: 'receipt-scanner', b: 'receipt', name: 'Intelligent Receipt Scanner', tag: 'Tells you before you lose the chance to take something back.', x: 11.0, z: -4.4 },
             { id: 'epafi', b: 'epafi', name: 'Epafi', tag: 'A kind little nudge to keep in touch.', x: 10.2, z: 1.2 },
             { id: 'shrinkray', b: 'shrinkray', name: 'ShrinkRay', tag: 'Big tasks, shrunk down to doable.', x: 13.2, z: -1.0 },
+            // The outer ring, out past the road loop; free spots for later: (-4, -18), (13, -12.5), (6.5, 17.5), (-15, 11), (-18.5, -4.5), (18, -5)
+            { id: 'furbycollector', b: 'furbycollector', name: 'Furby Collector', tag: 'Every Furby you own, on a toy-shop shelf.', x: -17.6, z: 2.4 },
+            { id: 'biriba', b: 'biriba', name: 'Biriba Online', tag: "Biriba, the way it's played at the kafeneio.", x: 17.2, z: 5.2 },
+            { id: 'vinylcollector', b: 'vinylcollector', name: 'Vinyl Collector', tag: 'Your records, in crates behind A to Z dividers.', x: 5.0, z: -17.2 },
+            { id: 'ravenwood', b: 'ravenwood', name: 'Last Light at Ravenwood', tag: 'One of your guests is not who they say they are.', x: -12.4, z: -13.6 },
         ];
         // Icon pins get rounded corners, like the launcher icons they are
         function roundedIcon(url, material) {
@@ -1326,12 +1425,12 @@
 
         // --- Greenery with forbidden-zone placement ---
         const roadSamples = roadCurve.getPoints(200);
-        const riverSamples = riverCurve.getPoints(50);
+        const riverSamples = riverCurve.getPoints(80);
         const footprints = [
             ...APPS.map(a => [a.x, a.z, 2.9]),
         ];
         function forbidden(x, z, roadMargin = 1.3) {
-            if (x * x + z * z > 256) return true;
+            if (x * x + z * z > (ISLAND_R - 1.2) ** 2) return true;
             for (const [fx, fz, fr] of footprints) {
                 const dx = x - fx, dz = z - fz;
                 if (dx * dx + dz * dz < fr * fr) return true;
@@ -1371,11 +1470,11 @@
         const greeneryGroup = new THREE.Group();
         const trees = [];
         let nTrees = 0, nBushes = 0, nFlowers = 0;
-        for (let i = 0; i < 600 && (nTrees < 30 || nBushes < 25 || nFlowers < 40); i++) {
-            const a = Math.random() * Math.PI * 2, rr = Math.sqrt(Math.random()) * 15.6;
+        for (let i = 0; i < 1000 && (nTrees < 42 || nBushes < 34 || nFlowers < 56); i++) {
+            const a = Math.random() * Math.PI * 2, rr = Math.sqrt(Math.random()) * (ISLAND_R - 1.4);
             const x = Math.cos(a) * rr, z = Math.sin(a) * rr;
             if (forbidden(x, z)) continue;
-            if (nTrees < 30) {
+            if (nTrees < 42) {
                 if (forbidden(x, z, 2.4)) continue; // trees need extra clearance from the road
                 const s = 0.42 + Math.random() * 0.55;
                 const tr = Math.random() < 0.45 ? pine(s) : broadleaf(s);
@@ -1385,7 +1484,7 @@
                 holder.add(tr);
                 greeneryGroup.add(holder); nTrees++;
                 trees.push({ obj: holder, x, z, phase: Math.random() * 6.28, lx: { x: 0, v: 0 }, lz: { x: 0, v: 0 } });
-            } else if (nBushes < 25) {
+            } else if (nBushes < 34) {
                 greeneryGroup.add(sphere(0.3 + Math.random() * 0.3, '#2d6a4f', x, 1.55, z, { roughness: 0.9 }));
                 nBushes++;
             } else {
@@ -1520,9 +1619,9 @@
                 wVel[j] *= drag; wVel[j + 2] *= drag;
                 wPos[j] += wVel[j] * dt; wPos[j + 1] += wVel[j + 1] * dt; wPos[j + 2] += wVel[j + 2] * dt;
                 const y = wPos[j + 1];
-                if (y < -33) { spawnDrop(i, 0); }
+                if (y < -38) { spawnDrop(i, 0); }
                 // Fade in at the lip, dissolve into mist on the way down
-                const fade = Math.min(1, wAge[i] / 0.15) * (1 - THREE.MathUtils.smoothstep(-y, 12, 32)) * wSeed[i];
+                const fade = Math.min(1, wAge[i] / 0.15) * (1 - THREE.MathUtils.smoothstep(-y, 14, 37)) * wSeed[i];
                 wCol[j] = 0.42 * fade; wCol[j + 1] = 0.7 * fade; wCol[j + 2] = 0.95 * fade;
             }
             wGeo.attributes.position.needsUpdate = true;
@@ -1609,14 +1708,14 @@
         // ---------------------------------------------------------------
         const AUTO = 0.035;                       // idle spin, rad/s
         const TARGET = new THREE.Vector3(0, 2.5, 0);
-        const rig = { yaw: 0.1, yawV: AUTO, pitch: 0.52, pitchT: 0.52, baseDist: 46 };
+        const rig = { yaw: 0.1, yawV: AUTO, pitch: 0.52, pitchT: 0.52, baseDist: 52 };
         function fit() {
             const w = heroEl.clientWidth, h = heroEl.clientHeight, aspect = w / h;
             camera.aspect = aspect;
             camera.updateProjectionMatrix();
             // Pull back on narrow screens until the whole island fits across
             const halfV = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-            rig.baseDist = clamp(19.5 / (halfV * aspect), 46, 96);
+            rig.baseDist = clamp(24.5 / (halfV * aspect), 52, 122);
             scene.fog.density = 0.009 * 46 / rig.baseDist;
             TARGET.y = aspect < 0.8 ? 0.5 : 2.5;
             renderer.setSize(w, h);
@@ -1699,7 +1798,7 @@
                 if (!l && raycaster.ray.intersectPlane(groundPlane, gp)) {
                     // Poke the island: it dips and rocks towards the tap, then settles
                     gl.copy(gp); world.worldToLocal(gl);
-                    if (gl.x * gl.x + gl.z * gl.z < 300) {
+                    if (gl.x * gl.x + gl.z * gl.z < ISLAND_R * ISLAND_R) {
                         bob.v -= 2.4;
                         tiltX.v += gl.z * 0.012; tiltZ.v -= gl.x * 0.012;
                         if (inPond(gl.x, gl.z, 0.7)) ripple(gl.x, gl.z, 0.9);
@@ -1774,7 +1873,7 @@
                 groundPlane.constant = -(GROUND + bob.x);
                 if (raycaster.ray.intersectPlane(groundPlane, gp)) {
                     gl.copy(gp); world.worldToLocal(gl);
-                    hasGround = gl.x * gl.x + gl.z * gl.z < 17.2 * 17.2;
+                    hasGround = gl.x * gl.x + gl.z * gl.z < (ISLAND_R + 0.2) ** 2;
                 }
             } else hovered = null;
             const cur = dragging ? 'grabbing' : hovered ? 'pointer' : 'grab';
@@ -1929,6 +2028,7 @@
             crystals.forEach((c, i) => { c.material.emissiveIntensity = 0.55 + 0.3 * Math.sin(t * 1.1 + i * 1.9); c.rotation.y += dt * 0.2; });
             cloudRing.rotation.y += dt * 0.006;
             blinkMats.forEach((m, i) => { m.emissiveIntensity = Math.sin(t * 3 + i * 1.7) > 0 ? 2.2 : 0.15; });
+            flickers.forEach(m => { m.emissiveIntensity = 1.6 + 0.35 * Math.sin(t * 7.3) * Math.sin(t * 2.9); });
             spinners.forEach(s => {
                 if (s.shrink) { s.obj.scale.setScalar(0.55 + 0.45 * (0.5 + 0.5 * Math.cos(t * 1.6))); return; }
                 if (s.pulse) { s.obj.children.forEach((r, i) => { const k = (t * 0.5 + i / 3) % 1; r.scale.setScalar(0.7 + k * 0.6); r.material.emissiveIntensity = 1.6 * (1 - k); r.material.opacity = 1 - k; }); return; }
