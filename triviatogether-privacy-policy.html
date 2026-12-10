@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trivia Together: Privacy Policy</title>
+<link rel="canonical" href="https://tristonia.com/triviatogether-privacy-policy.html">
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.6; color: #1E2422; background: #F6F1E7; }
+  h1 { color: #1F2A44; font-size: 2rem; margin-bottom: 0.2rem; }
+  h2 { color: #1F2A44; font-size: 1.2rem; margin-top: 2rem; }
+  a { color: #1F2A44; }
+  .back { font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<p class="back"><a href="https://tristonia.com/apps.html">Tristonia apps</a></p>
+<h1>Trivia Together — Privacy Policy</h1>
+  <p class="updated">Last updated: 26 June 2026</p>
+
+  <p>Trivia Together (&ldquo;the app&rdquo;) is a trivia game. This policy explains what data the
+  app handles and why.</p>
+
+  <h2>What we collect</h2>
+  <p>The app works fully offline for solo play and collects nothing until you choose to sign in.
+  When you <strong>sign in with Google (SSO)</strong> to save progress, we process:</p>
+  <ul>
+    <li><strong>Account identifiers</strong> — your Google account&rsquo;s user id, display name, and
+    email, via Firebase Authentication.</li>
+    <li><strong>Game stats</strong> — your cumulative score, games played, accuracy, best score, and a
+    per-round history, stored in Cloud Firestore under your account.</li>
+    <li><strong>Progression data</strong> — earned in-game coins, unlocked achievements, win/streak
+    counters, per-category performance, and owned power-ups (your &ldquo;inventory&rdquo;). Coins are a
+    virtual currency you earn by playing.</li>
+    <li><strong>Match data</strong> — when you play an online 1v1 match, the match record (the two
+    players&rsquo; account ids, turns, and result) is stored in Cloud Firestore so both players can take
+    their turns. Friend invites use a short, randomly generated code, not your contacts.</li>
+  </ul>
+  <p>We do <strong>not</strong> collect your contacts, your location, or any sensitive personal
+  categories.</p>
+
+  <h2>How it is used</h2>
+  <ul>
+    <li>To authenticate you and keep you signed in.</li>
+    <li>To save your stats and progression across devices and rank you on the leaderboard.</li>
+    <li>To run online 1v1 matches between you and another player.</li>
+  </ul>
+  <p>Your display name and total score are visible to other signed-in players on the
+  <strong>leaderboard</strong>. Your email and per-round history are private to you.</p>
+
+  <h2>Advertising</h2>
+  <p>Trivia Together shows <strong>optional rewarded video ads</strong>: you choose to watch one in
+  exchange for in-game coins, and nothing is shown unless you tap "Watch an ad". Ads are served by
+  Google AdMob, which may collect your device's advertising ID and coarse device information to
+  serve and measure ads. See
+  <a href="https://policies.google.com/technologies/ads">how Google uses information from apps
+  that use its services</a>. You can reset or delete your advertising ID at any time in Android
+  Settings &rarr; Privacy &rarr; Ads.</p>
+
+  <h2>Where it is stored</h2>
+  <p>Data is stored in Google Firebase (Authentication + Cloud Firestore). Access is restricted by
+  Firestore security rules: only you can write your records, and game history is readable only by you.</p>
+
+  <h2>Trivia questions</h2>
+  <p>Questions are fetched from the Open Trivia Database (<a href="https://opentdb.com">opentdb.com</a>)
+  over HTTPS. No personal data is sent to that service.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>You can use the app without signing in (solo play).</li>
+    <li>Signing out stops syncing on the device.</li>
+    <li>To delete your account data, contact the developer (see below) and we will remove your
+    <code>users/{uid}</code> document, game history, and progression data.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children under 13 and does not knowingly collect their data.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:dev@tristonia.com">dev@tristonia.com</a>.
+  To delete your account and data, see <a href="https://trivia-together.web.app/delete.html">how to delete your account</a>.</p>
+</body>
+</html>
