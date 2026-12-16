@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biriba Online · Μπιρίμπα Online</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://tristonia.com/biriba.html">
+<link rel="alternate" hreflang="el" href="https://tristonia.com/biriba-el.html">
+<link rel="alternate" hreflang="en" href="https://tristonia.com/biriba.html">
+<script>
+// The Play listing has one website field for every language, so it points here.
+// Greek phones and browsers go to the Greek page; everyone else to the English one.
+(function () {
+  var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+  var greek = langs.some(function (l) { return /^el\b/i.test(l); });
+  location.replace(greek ? '/biriba-el.html' : '/biriba.html');
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/biriba.html"></noscript>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:-apple-system,system-ui,sans-serif;background:#12474F;color:#F7F3EC}a{color:#E8B84A;margin:0 .6em}</style>
+</head>
+<body>
+<p><a href="/biriba-el.html" lang="el" hreflang="el">Ελληνικά</a> · <a href="/biriba.html" lang="en" hreflang="en">English</a></p>
+</body>
+</html>
