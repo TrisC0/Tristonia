@@ -23,13 +23,13 @@
 
 <p class="updated">Last Updated: 16 December 2026</p>
 
-<p><strong>ShrinkRay runs its AI on your phone. Your tasks and the steps it writes stay on your device. We do not collect, receive or store them, and ShrinkRay&rsquo;s own code contains no analytics or crash-reporting code.</strong></p>
+<p><strong>ShrinkRay runs its AI on your phone. Your tasks and the steps it writes are stored on your phone, not on our servers. We do not collect, receive or store them unless you choose to report a result, and ShrinkRay&rsquo;s own code contains no analytics or crash-reporting code.</strong></p>
 
 <p><strong>Generative AI Disclosure:</strong> ShrinkRay uses on-device generative artificial intelligence to break tasks into smaller steps. You can report offensive or unsatisfactory AI-generated content from the app (the report button on the results screen) or by email to <a href="mailto:dev@tristonia.com">dev@tristonia.com</a>.</p>
 
 <h2>1. About ShrinkRay</h2>
 
-<p>ShrinkRay is a productivity app that breaks a task you type into smaller, manageable steps. The AI engine runs locally on your phone, so your tasks and results are processed on your device and are not sent to any server.</p>
+<p>ShrinkRay is a productivity app that breaks a task you type or say into smaller, manageable steps. The AI engine runs locally on your phone, so your tasks and results are processed on your device and the app does not send them to us.</p>
 
 <h2>2. When the App Uses the Internet</h2>
 
@@ -37,7 +37,7 @@
 
 <ul>
     <li><strong>The one-time AI engine download.</strong> On first launch the app downloads the AI model file from Hugging Face (huggingface.co). No task text or personal data is sent with this request. As with any download, Hugging Face receives your IP address and basic request details, under its own privacy policy. Once the engine is installed, ShrinkRay works fully offline.</li>
-    <li><strong>Google Play Billing,</strong> which the app connects to when it opens so it can offer and restore the optional one-time Pro unlock. Google handles the payment and we never see your card details. Google&rsquo;s billing library is built into the app and may send Google its own diagnostic data about the Play Store connection. Google&rsquo;s privacy policy applies.</li>
+    <li><strong>Google Play Billing,</strong> which the app connects to when it opens so it can offer and restore the optional supporter pack and tips. Google handles the payment and we never see your card details. Google Play libraries built into the app (billing and the In-App Review prompt) may send Google their own diagnostic data about the Play Store connection. Google&rsquo;s privacy policy applies.</li>
     <li><strong>Google Play In-App Review,</strong> which may show Google&rsquo;s standard prompt to rate the app. Google handles any rating you leave.</li>
 </ul>
 
@@ -60,6 +60,14 @@
 <h2>4. Data Stored on Your Device</h2>
 
 <p>Your tasks, their steps, and your preferences are saved on your phone so you can come back to them. They stay there for as long as the app is installed or until you clear the app&rsquo;s data. We do not keep copies on any server.</p>
+
+<p>If Android backup is turned on, Android includes your tasks and preferences in your own Google account backup, so they come back on a new phone. That backup is handled by Google under your account and we cannot see it. A running step timer is left out of the backup. You can turn backup off in your phone&rsquo;s settings.</p>
+
+<h3>4.1 Voice Input</h3>
+<p>If you tap the microphone, ShrinkRay uses your phone&rsquo;s on-device speech recogniser to turn your words into text. Audio is processed on your phone, is not recorded or stored by ShrinkRay, and is not sent to us. The microphone is only offered on phones that support on-device recognition, and only after you allow the microphone permission. You can say no and type instead.</p>
+
+<h3>4.2 Step Timer and Widget</h3>
+<p>The step timer uses notifications to show the countdown and tell you when time is up, and can use Android&rsquo;s alarms to ring on time. The home screen widget shows the next step of your newest task. Both work on your phone and send nothing to us. You can turn notifications off in your phone&rsquo;s settings and remove the widget at any time.</p>
 
 <h2>5. AI Content Safety and Responsible Use</h2>
 
@@ -89,7 +97,7 @@
 
 <h2>7. Data Security</h2>
 
-<p>Because your tasks stay on your device, their security depends on the security of your device. We recommend:</p>
+<p>Because your tasks are stored on your device, their security depends on the security of your device. We recommend:</p>
 
 <ul>
     <li>Keeping your device&rsquo;s operating system up to date</li>
@@ -103,10 +111,11 @@
 
 <h2>9. Your Rights and Choices</h2>
 
-<p>Because ShrinkRay keeps your tasks on your device, you stay in control of them. You can:</p>
+<p>Because ShrinkRay stores your tasks on your device, you stay in control of them. You can:</p>
 
 <ul>
     <li><strong>Delete your data:</strong> Delete tasks in the app, or clear the app&rsquo;s data through your device settings or uninstall the app to remove everything stored locally</li>
+        <li><strong>Turn off backup:</strong> Turn off Android backup in your phone&rsquo;s settings if you do not want your tasks in your Google account backup</li>
     <li><strong>Use the app offline:</strong> After the initial AI engine download, you can use ShrinkRay without any internet connection</li>
 </ul>
 
@@ -115,7 +124,7 @@
 <h2>10. Third-Party Services</h2>
 
 <ul>
-    <li><strong>Google Play:</strong> app distribution and updates, Billing for the optional Pro unlock, and the In-App Review prompt</li>
+    <li><strong>Google Play:</strong> app distribution and updates, Billing for the optional supporter pack and tips, and the In-App Review prompt</li>
     <li><strong>Hugging Face:</strong> hosts the one-time AI engine download</li>
 </ul>
 
