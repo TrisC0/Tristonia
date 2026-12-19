@@ -16,25 +16,51 @@
 <body>
 <p class="back"><a href="https://tristonia.com/apps.html">Tristonia apps</a></p>
 <h1>Trivia Together — Privacy Policy</h1>
-  <p class="updated">Last updated: 26 June 2026</p>
+  <p class="updated">Last updated: 19 December 2026</p>
 
   <p>Trivia Together (&ldquo;the app&rdquo;) is a trivia game. This policy explains what data the
   app handles and why.</p>
 
   <h2>What we collect</h2>
-  <p>The app works fully offline for solo play and collects nothing until you choose to sign in.
-  When you <strong>sign in with Google (SSO)</strong> to save progress, we process:</p>
+  <p>Trivia Together is an online game. The first time you open it, the app starts a
+  <strong>guest session</strong> for you: an anonymous Firebase Authentication account with a
+  randomly generated player name. You do not have to sign in, but your play is stored against that
+  guest account from the start. You can <strong>sign in with Google (SSO)</strong> to keep the same
+  progress if you change phone. For guests and signed-in players we process:</p>
   <ul>
-    <li><strong>Account identifiers</strong> — your Google account&rsquo;s user id, display name, and
-    email, via Firebase Authentication.</li>
+    <li><strong>Account identifiers</strong> — a Firebase user id and your display name (the
+    generated one, or one you choose). If you sign in with Google, Firebase Authentication also
+    holds your Google account&rsquo;s email address and profile photo address. Your email is only
+    shown to you, on your own profile.</li>
+    <li><strong>Profile picture</strong> — the avatar or collected card you choose. If you signed in
+    with Google you can switch on &ldquo;Show my Google photo&rdquo;; the address of your Google
+    profile photo is then stored with your profile and the photo is shown to other players. It is
+    off unless you turn it on, and turning it off removes it.</li>
     <li><strong>Game stats</strong> — your cumulative score, games played, accuracy, best score, and a
     per-round history, stored in Cloud Firestore under your account.</li>
-    <li><strong>Progression data</strong> — earned in-game coins, the cards you have collected (feat
-    cards included) and your progress towards them, win/streak counters, per-category performance, and owned power-ups (your &ldquo;inventory&rdquo;). Coins are a
-    virtual currency you earn by playing.</li>
-    <li><strong>Match data</strong> — when you play an online 1v1 match, the match record (the two
-    players&rsquo; account ids, turns, and result) is stored in Cloud Firestore so both players can take
-    their turns. Friend invites use a short, randomly generated code, not your contacts.</li>
+    <li><strong>Progression data</strong> — your in-game coins, the cards you have collected (feat
+    cards included) and your progress towards them, win/streak counters, the days you played,
+    per-category performance, and owned power-ups (your &ldquo;inventory&rdquo;). To count daily
+    streaks and time-based cards, the app sends your device&rsquo;s date and time-zone offset.</li>
+    <li><strong>Match data</strong> — when you play a 1v1 match, the match record (the two
+    players&rsquo; account ids, display names and avatars, the answers given and how long each took,
+    turns, and result) is stored in Cloud Firestore so both players can take their turns. Friend
+    invites use a short, randomly generated code or link, not your contacts. If you send or answer a
+    friend request, the request (the two account ids and its status) is stored.</li>
+    <li><strong>Purchases</strong> — coins are a virtual currency. You earn them by playing or by
+    watching an optional ad, and you can also buy coin packs and a one-off Pro unlock with real
+    money through Google Play. Google Play takes the payment; the app never receives your card or
+    bank details. To check a purchase and credit it, the app sends Google Play&rsquo;s purchase
+    token to our server, which confirms it with Google Play and keeps a record of the token, the
+    product bought, your account id and the time.</li>
+    <li><strong>Notifications</strong> — a Firebase Cloud Messaging token for your device is stored
+    with your profile so we can send a notification when it is your turn. It is removed when you
+    sign out.</li>
+    <li><strong>Analytics and crash reports</strong> — the app uses Google Analytics for Firebase and
+    Firebase Crashlytics. They record app events (for example a match started or finished, a turn
+    played, whether a question was answered correctly, an invite sent) and crash reports, together
+    with device information and app-instance identifiers collected by those Google services. See
+    <a href="https://firebase.google.com/support/privacy">privacy and security in Firebase</a>.</li>
   </ul>
   <p>We do <strong>not</strong> collect your contacts, your location, or any sensitive personal
   categories.</p>
@@ -43,10 +69,15 @@
   <ul>
     <li>To authenticate you and keep you signed in.</li>
     <li>To save your stats and progression across devices and rank you on the leaderboard.</li>
-    <li>To run online 1v1 matches between you and another player.</li>
+    <li>To run 1v1 matches between you and another player, and to notify you when it is your turn.</li>
+    <li>To check purchases with Google Play and credit what you bought.</li>
+    <li>To see how the game is used and to find and fix crashes.</li>
   </ul>
-  <p>Your display name and total score are visible to other signed-in players on the
-  <strong>leaderboard</strong>. Your email and per-round history are private to you.</p>
+  <p>Other players, guests included, can see your display name, profile picture (including your
+  Google photo if you switched it on), total score, games played, accuracy and best streak on the
+  <strong>leaderboard</strong> and your player profile. Your opponent in a match also sees your
+  answers and score in that match. Your email, per-round history and purchase records are not shown
+  to other players.</p>
 
   <h2>Advertising</h2>
   <p>Trivia Together shows <strong>optional rewarded video ads</strong>: you choose to watch one in
@@ -58,8 +89,10 @@
   Settings &rarr; Privacy &rarr; Ads.</p>
 
   <h2>Where it is stored</h2>
-  <p>Data is stored in Google Firebase (Authentication + Cloud Firestore). Access is restricted by
-  Firestore security rules: only you can write your records, and game history is readable only by you.</p>
+  <p>Data is stored in Google Firebase (Authentication + Cloud Firestore), and Firebase Cloud
+  Functions and Cloud Messaging process it to run the game. Access is restricted by Firestore
+  security rules: only you and the game&rsquo;s own server code can write your records, and game
+  history is readable only by you.</p>
 
   <h2>Trivia questions</h2>
   <p>Questions are fetched from the Open Trivia Database (<a href="https://opentdb.com">opentdb.com</a>)
@@ -67,7 +100,10 @@
 
   <h2>Your choices</h2>
   <ul>
-    <li>You can use the app without signing in (solo play).</li>
+    <li>You can play as a guest without signing in with Google. Guest play is still online and is
+    stored against your guest account, as described above.</li>
+    <li>You can leave the Google photo switch off, refuse notifications, and never watch an ad or
+    buy anything.</li>
     <li>Signing out stops syncing on the device.</li>
     <li>To delete your account data, contact the developer (see below) and we will remove your
     <code>users/{uid}</code> document, game history, and progression data.</li>
