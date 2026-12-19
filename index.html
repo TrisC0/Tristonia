@@ -1274,6 +1274,24 @@
                 return top + 2.0;
             },
             // Last Light at Ravenwood: a dark manor with a tower and one lit window
+            // Ready in 3: a household emergency kit, a crate with a cross, water bottles and a lit torch
+            readyin3(g) {
+                plinth(g, 2.6, 2.0, '#4a5a4c');
+                const kit = '#2f6b4f', lid = '#25573f', cream = '#f2ece0';
+                g.add(box(1.7, 1.0, 1.1, kit, -0.2, 0.72, 0, { roughness: 0.7 }));
+                g.add(box(1.78, 0.14, 1.18, lid, -0.2, 1.29, 0, { roughness: 0.6 }));
+                g.add(box(0.5, 0.08, 0.08, '#1d2a22', -0.2, 1.42, 0, { roughness: 0.5 }));
+                g.add(box(0.44, 0.14, 0.02, cream, -0.2, 0.74, 0.56, { roughness: 0.6 }));
+                g.add(box(0.14, 0.44, 0.02, cream, -0.2, 0.74, 0.56, { roughness: 0.6 }));
+                [[0.95, 0.25], [1.2, -0.05], [0.95, -0.35]].forEach(([x, z]) => {
+                    g.add(smoothCyl(0.13, 0.13, 0.7, '#8ec5e8', x, 0.57, z, { segments: 14, roughness: 0.15, metalness: 0.1 }));
+                    g.add(smoothCyl(0.06, 0.06, 0.1, '#2b6cb0', x, 0.97, z, { segments: 10 }));
+                });
+                g.add(smoothCyl(0.08, 0.1, 0.5, '#e48a45', -0.9, 1.61, 0.15, { segments: 12, roughness: 0.5 }));
+                const beam = glow('#ffe2a8', 1.6);
+                add(g, new THREE.CircleGeometry(0.08, 16), beam, -0.9, 1.87, 0.15).rotation.x = -Math.PI / 2;
+                return 2.8;
+            },
             ravenwood(g) {
                 plinth(g, 2.9, 2.2, '#3a3440');
                 const wall = '#2a2430', roof = '#7a1f2b', trim = '#c9a24b';
@@ -1375,10 +1393,11 @@
             { id: 'receipt-scanner', b: 'receipt', name: 'Intelligent Receipt Scanner', tag: 'Tells you before you lose the chance to take something back.', x: 11.0, z: -4.4 },
             { id: 'epafi', b: 'epafi', name: 'Epafi', tag: 'A kind little nudge to keep in touch.', x: 10.2, z: 1.2 },
             { id: 'shrinkray', b: 'shrinkray', name: 'ShrinkRay', tag: 'Big tasks, shrunk down to doable.', x: 13.2, z: -1.0 },
-            // The outer ring, out past the road loop; free spots for later: (-4, -18), (13, -12.5), (6.5, 17.5), (-15, 11), (-18.5, -4.5), (18, -5)
+            // The outer ring, out past the road loop; free spots for later: (-4, -18), (6.5, 17.5), (-15, 11), (-18.5, -4.5), (18, -5)
             { id: 'furbycollector', b: 'furbycollector', name: 'Furby Collector', tag: 'Every Furby you own, on a toy-shop shelf.', x: -17.6, z: 2.4 },
             { id: 'biriba', b: 'biriba', name: 'Biriba Online', tag: "Biriba, the way it's played at the kafeneio.", x: 17.2, z: 5.2 },
             { id: 'vinylcollector', b: 'vinylcollector', name: 'Vinyl Collector', tag: 'Your records, in crates behind A to Z dividers.', x: 5.0, z: -17.2 },
+            { id: 'readyin3', b: 'readyin3', name: 'Ready in 3', tag: 'Three days of supplies, sized for your household.', x: 13.0, z: -12.5 },
             { id: 'ravenwood', b: 'ravenwood', name: 'Last Light at Ravenwood', tag: 'One of your guests is not who they say they are.', x: -12.4, z: -13.6 },
         ];
         // Icon pins get rounded corners, like the launcher icons they are

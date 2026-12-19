@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Apps | Tristonia</title>
-    <meta name="description" content="Android apps from Tristonia: a Furby collection tracker, an MTG binder and card scanner, a video game collection tracker, a vinyl record collection app, a book scanner, a block puzzle game, a Greek card game, a murder mystery party game, a decision wheel, an ADHD task breakdown app and more.">
+    <meta name="description" content="Android apps from Tristonia: an emergency kit checklist, a Furby collection tracker, an MTG binder and card scanner, a video game collection tracker, a vinyl record collection app, a book scanner, a block puzzle game, a Greek card game, a murder mystery party game, a decision wheel, an ADHD task breakdown app and more.">
     <link rel="canonical" href="https://tristonia.com/apps.html">
     <link rel="icon" href="assets/design/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="assets/design/favicon-32.png" sizes="32x32" type="image/png">
@@ -12,7 +12,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tristonia.com/apps.html">
     <meta property="og:title" content="Apps | Tristonia">
-    <meta property="og:description" content="Android apps from Tristonia: a Furby collection tracker, an MTG binder and card scanner, a video game collection tracker, a vinyl record collection app, a book scanner, a block puzzle game, a Greek card game, a murder mystery party game, a decision wheel, an ADHD task breakdown app and more.">
+    <meta property="og:description" content="Android apps from Tristonia: an emergency kit checklist, a Furby collection tracker, an MTG binder and card scanner, a video game collection tracker, a vinyl record collection app, a book scanner, a block puzzle game, a Greek card game, a murder mystery party game, a decision wheel, an ADHD task breakdown app and more.">
     <meta property="og:image" content="https://tristonia.com/assets/design/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -294,12 +294,14 @@
         }
         .app-feature--decision-spinner .feature-item__dot { background: var(--accent-warm); box-shadow: 0 0 12px var(--accent-warm); }
         .app-feature--decision-spinner .app-feature__tagline { color: var(--accent-3); }
+        .app-feature--decision-spinner .gallery-shot { aspect-ratio: 1080 / 1920; }
 
         /* ShrinkRay accent variant */
         .app-feature--shrinkray {
             background: linear-gradient(160deg, rgba(114,239,221,0.05), rgba(120,180,255,0.04));
         }
         .app-feature--shrinkray .app-feature__tagline { color: var(--accent-mint); }
+        .app-feature--shrinkray .gallery-shot { aspect-ratio: 1080 / 2160; }
 
         /* Trivia Together accent variant */
         .app-feature--trivia-together {
@@ -307,7 +309,7 @@
         }
         .app-feature--trivia-together .feature-item__dot { background: #c6f23e; box-shadow: 0 0 12px #c6f23e; }
         .app-feature--trivia-together .app-feature__tagline { color: var(--accent); }
-        .app-feature--trivia-together .gallery-shot { aspect-ratio: 1320 / 2346; }
+        .app-feature--trivia-together .gallery-shot { aspect-ratio: 1080 / 1920; }
 
         /* Kudos Cards accent variant */
         .app-feature--kudoscards {
@@ -315,7 +317,7 @@
         }
         .app-feature--kudoscards .feature-item__dot { background: #c9971f; box-shadow: 0 0 12px #c9971f; }
         .app-feature--kudoscards .app-feature__tagline { color: #8b85ff; }
-        .app-feature--kudoscards .gallery-shot { aspect-ratio: 1080 / 2400; }
+        .app-feature--kudoscards .gallery-shot { aspect-ratio: 1080 / 1920; }
 
         /* Epafi accent variant */
         .app-feature--epafi {
@@ -323,7 +325,7 @@
         }
         .app-feature--epafi .feature-item__dot { background: #6b7a3a; box-shadow: 0 0 12px #6b7a3a; }
         .app-feature--epafi .app-feature__tagline { color: #e07a55; }
-        .app-feature--epafi .gallery-shot { aspect-ratio: 1080 / 2400; }
+        .app-feature--epafi .gallery-shot { aspect-ratio: 1080 / 1920; }
 
         /* Cartridge accent variant */
         .app-feature--cartridge {
@@ -331,7 +333,7 @@
         }
         .app-feature--cartridge .feature-item__dot { background: #3ddcff; box-shadow: 0 0 12px #3ddcff; }
         .app-feature--cartridge .app-feature__tagline { color: #ff3d7f; }
-        .app-feature--cartridge .gallery-shot { aspect-ratio: 1080 / 2400; }
+        .app-feature--cartridge .gallery-shot { aspect-ratio: 1080 / 1920; }
 
         /* Murmle (formerly Mumblr) accent variant */
         .app-feature--mumblr {
@@ -391,7 +393,13 @@
         .app-feature--biriba { background: linear-gradient(160deg, rgba(20,80,80,0.14), rgba(232,184,74,0.05)); }
         .app-feature--biriba .feature-item__dot { background: #3fa88f; box-shadow: 0 0 12px #3fa88f; }
         .app-feature--biriba .app-feature__tagline { color: #e8b84a; }
-        .app-feature--biriba .gallery-shot { aspect-ratio: 540 / 1080; }
+        .app-feature--biriba .gallery-shot { aspect-ratio: 1080 / 2160; }
+
+        /* Ready in 3 accent variant */
+        .app-feature--readyin3 { background: linear-gradient(160deg, rgba(64,120,90,0.12), rgba(232,140,70,0.05)); }
+        .app-feature--readyin3 .feature-item__dot { background: #e48a45; box-shadow: 0 0 12px #e48a45; }
+        .app-feature--readyin3 .app-feature__tagline { color: #f2ae74; }
+        .app-feature--readyin3 .gallery-shot { aspect-ratio: 1080 / 1920; }
 
         /* Vinyl Collector accent variant */
         .app-feature--vinylcollector { background: linear-gradient(160deg, rgba(216,67,43,0.09), rgba(251,247,238,0.04)); }
@@ -427,7 +435,7 @@
         }
         .app-feature--shelfie .feature-item__dot { background: #c9a45c; box-shadow: 0 0 12px #c9a45c; }
         .app-feature--shelfie .app-feature__tagline { color: #e07a5f; }
-        .app-feature--shelfie .gallery-shot { aspect-ratio: 1080 / 2400; }
+        .app-feature--shelfie .gallery-shot { aspect-ratio: 1080 / 1920; }
 
         /* Chockablock accent variant */
         .app-feature--chockablock {
@@ -435,7 +443,7 @@
         }
         .app-feature--chockablock .feature-item__dot { background: #e0a44f; box-shadow: 0 0 12px #e0a44f; }
         .app-feature--chockablock .app-feature__tagline { color: #e0a44f; }
-        .app-feature--chockablock .gallery-shot { aspect-ratio: 1080 / 2274; }
+        .app-feature--chockablock .gallery-shot { aspect-ratio: 1080 / 1920; }
         .status-pill {
             display: inline-flex;
             align-items: center;
@@ -481,7 +489,7 @@
                 <span class="split-line" data-autoplay="true"><span>Apps with</span></span>
                 <span class="split-line" data-autoplay="true"><span><em>character.</em></span></span>
             </h1>
-            <p class="lead reveal" data-delay="3">Twenty apps so far. Each one started as something I couldn't stop thinking about, and I kept going until I would happily use it on my own phone.</p>
+            <p class="lead reveal" data-delay="3">Twenty-one apps so far. Each one started as something I couldn't stop thinking about, and I kept going until I would happily use it on my own phone.</p>
             <div class="app-dock-wrap reveal" data-delay="4">
                 <nav class="app-dock" aria-label="Jump to an app"></nav>
                 <div class="app-dock-label" aria-hidden="true">Jump to an app</div>
@@ -492,6 +500,49 @@
     <!-- ===== APP FEATURES ===== -->
     <section style="padding-top: 0;">
         <div class="container">
+            <!-- ===== READY IN 3 ===== -->
+            <article id="readyin3" class="app-feature app-feature--readyin3 reveal">
+                <div class="app-feature__top">
+                    <div class="app-feature__icon"><img loading="lazy" decoding="async" src="assets/readyin3/icon.png" alt="Ready in 3"></div>
+                    <div>
+                        <div class="app-feature__name">Ready in 3</div>
+                        <div class="app-feature__platform">Android · Emergency kit</div>
+                    </div>
+                    <div class="app-feature__index">01 / 21</div>
+                </div>
+
+                <p class="app-feature__tagline">"Three days of supplies, sized for your household."</p>
+
+                <p class="app-feature__desc">
+                    Ready in 3 is an emergency kit checklist for UK households, built on the UK's published Be Ready advice: have what you need to get through 3 days without power, water, phones or the internet. Tell it who lives with you and it sizes the kit, works out your water, and nudges you before the batteries, food or medicines go out of date. There's a household plan you can print for when your phone is flat, and offline guides for a power cut, flooding, storms and more. It's an independent app, not a government one.
+                </p>
+
+                <div class="gallery">
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/readyin3/store_kit.jpg" alt="Your household kit and how far along it is"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/readyin3/store_water.jpg" alt="Water worked out for your household"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/readyin3/store_plan.jpg" alt="The household emergency plan with useful numbers"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/readyin3/store_guides.jpg" alt="Offline guides for power cuts, floods and more"></div>
+                </div>
+
+                <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
+                <div class="features-grid">
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>A 3-day emergency kit checklist sized for your household, with baby and pet supplies if you need them</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Water worked out for you: 3 litres per person per day for 3 days</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Use-by reminders and a kit check every six months, never more than one of each a week</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>A household plan with your meeting point, contacts and where to turn off water, gas and electricity, to share or print</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Offline emergency preparedness guides for power cuts, flooding, storms, cold and heat, each linked to the official advice</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Completely free. No ads, no purchases, no account, and what you enter stays on your phone</p></div>
+                </div>
+
+                <div class="app-feature__cta-row">
+                    <a href="https://play.google.com/store/apps/details?id=com.tristonia.readyin3&hl=en" class="store-btn" target="_blank" rel="noopener noreferrer" data-magnetic data-magnetic-strength="0.15">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 1.33a1 1 0 0 1 0 1.732l-2.302 1.33-2.542-2.546 2.542-2.546zM5.864 3.658L16.8 9.99l-2.302 2.302L5.864 3.658z"/></svg>
+                        Get it on Google Play
+                    </a>
+                    <a href="readyin3-privacy-policy.html" class="text-link">Privacy Policy</a>
+                </div>
+            </article>
+
             <!-- ===== FURBY COLLECTOR ===== -->
             <article id="furbycollector" class="app-feature app-feature--furbycollector reveal">
                 <div class="app-feature__top">
@@ -500,7 +551,7 @@
                         <div class="app-feature__name">Furby Collector</div>
                         <div class="app-feature__platform">Android · Furby Collection Tracker</div>
                     </div>
-                    <div class="app-feature__index">01 / 20</div>
+                    <div class="app-feature__index">02 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Every Furby you own, on a toy-shop shelf."</p>
@@ -543,7 +594,7 @@
                         <div class="app-feature__name">Biriba Online</div>
                         <div class="app-feature__platform">Android · Greek Card Game</div>
                     </div>
-                    <div class="app-feature__index">02 / 20</div>
+                    <div class="app-feature__index">03 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Biriba, the way it's played at the kafeneio."</p>
@@ -553,9 +604,10 @@
                 </p>
 
                 <div class="gallery">
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/biriba/screenshot_home.png" alt="The home screen with online and offline games"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/biriba/screenshot_game.png" alt="A hand of Biriba on the green felt"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/biriba/screenshot_leaderboard.png" alt="The weekly leaderboard"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/biriba/store_home.jpg" alt="Biriba home screen with quick match, tables and the daily tournament"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/biriba/store_game.jpg" alt="A 2 v 2 game of Biriba on a wooden table"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/biriba/store_online.jpg" alt="Play online: quick match or join an open table"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/biriba/store_leaderboard.jpg" alt="The all-time leaderboard"></div>
                 </div>
 
                 <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
@@ -566,6 +618,7 @@
                     <div class="feature-item"><span class="feature-item__dot"></span><p>Leaderboards for all time, this week and your country, plus a daily tournament</p></div>
                     <div class="feature-item"><span class="feature-item__dot"></span><p>Fair play: a turn clock with warnings and forfeit, report and block, coins never buy better cards</p></div>
                     <div class="feature-item"><span class="feature-item__dot"></span><p>Large, clear cards on a calm green felt</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>In Greek, English and seven more languages, set in the app without changing your phone's language</p></div>
                     <div class="feature-item"><span class="feature-item__dot"></span><p>Free to play with ads and optional coin purchases. Coins are for play only, no real money prizes</p></div>
                 </div>
 
@@ -588,7 +641,7 @@
                         <div class="app-feature__name">Vinyl Collector</div>
                         <div class="app-feature__platform">Android · Vinyl Record Collection</div>
                     </div>
-                    <div class="app-feature__index">03 / 20</div>
+                    <div class="app-feature__index">04 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your records, in crates behind A to Z dividers."</p>
@@ -631,7 +684,7 @@
                         <div class="app-feature__name">Last Light at Ravenwood</div>
                         <div class="app-feature__platform">Android · Murder Mystery Party Game</div>
                     </div>
-                    <div class="app-feature__index">04 / 20</div>
+                    <div class="app-feature__index">05 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"One of your guests is not who they say they are."</p>
@@ -674,7 +727,7 @@
                         <div class="app-feature__name">Murmle</div>
                         <div class="app-feature__platform">Android · Offline Voice to Text</div>
                     </div>
-                    <div class="app-feature__index">05 / 20</div>
+                    <div class="app-feature__index">06 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your voice, turned into text, without sending a word anywhere."</p>
@@ -715,7 +768,7 @@
                         <div class="app-feature__name">Grovestead</div>
                         <div class="app-feature__platform">Android · Brain Puzzle Game</div>
                     </div>
-                    <div class="app-feature__index">06 / 20</div>
+                    <div class="app-feature__index">07 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Solve the puzzle. Grow the woodland."</p>
@@ -758,7 +811,7 @@
                         <div class="app-feature__name">Lent Out</div>
                         <div class="app-feature__platform">Android · Loan Tracker</div>
                     </div>
-                    <div class="app-feature__index">07 / 20</div>
+                    <div class="app-feature__index">08 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Remember who has your stuff."</p>
@@ -801,7 +854,7 @@
                         <div class="app-feature__name">Nine Pocket</div>
                         <div class="app-feature__platform">Android · Magic: The Gathering Binders</div>
                     </div>
-                    <div class="app-feature__index">08 / 20</div>
+                    <div class="app-feature__index">09 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Every card in a sleeved pocket, in binders you carry on your phone."</p>
@@ -843,7 +896,7 @@
                         <div class="app-feature__name">The Little Things</div>
                         <div class="app-feature__platform">Android · Mindfulness</div>
                     </div>
-                    <div class="app-feature__index">09 / 20</div>
+                    <div class="app-feature__index">10 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Meditation for people who can't sit still."</p>
@@ -885,7 +938,7 @@
                         <div class="app-feature__name">Intelligent Receipt Scanner</div>
                         <div class="app-feature__platform">Android · Receipts & Spending</div>
                     </div>
-                    <div class="app-feature__index">10 / 20</div>
+                    <div class="app-feature__index">11 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Tells you before you lose the chance to take something back."</p>
@@ -927,7 +980,7 @@
                         <div class="app-feature__name">Cartridge</div>
                         <div class="app-feature__platform">Android · Game Collection</div>
                     </div>
-                    <div class="app-feature__index">11 / 20</div>
+                    <div class="app-feature__index">12 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your game shelf, lit up like a shop."</p>
@@ -937,10 +990,10 @@
                 </p>
 
                 <div class="gallery">
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/cartridge/screenshot_shelf.png" alt="PlayStation shelves under neon signs, with case spines"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/cartridge/screenshot_carts.png" alt="Loose SNES, Game Boy and GBA cartridges standing face out"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/cartridge/screenshot_detail.png" alt="A game taken off the shelf, showing its box art, status and condition"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/cartridge/screenshot_search.png" alt="Adding a game by name, with box art in the results"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/cartridge/store_shelf.jpg" alt="A neon game shelf, sorted by platform"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/cartridge/store_detail.jpg" alt="Cover, play status, condition and notes for a game"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/cartridge/store_cartridges.jpg" alt="Loose Nintendo 64 cartridges standing face out"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/cartridge/store_scan.jpg" alt="Scanning a barcode to add a game"></div>
                 </div>
 
                 <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
@@ -970,7 +1023,7 @@
                         <div class="app-feature__name">Big Heads</div>
                         <div class="app-feature__platform">Android · Vinyl Figure Collection · Coming soon</div>
                     </div>
-                    <div class="app-feature__index">12 / 20</div>
+                    <div class="app-feature__index">13 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your vinyl figures, in a lit display cabinet."</p>
@@ -1007,7 +1060,7 @@
                         <div class="app-feature__name">Jellycat Collector</div>
                         <div class="app-feature__platform">Android · Unofficial fan app · Coming soon</div>
                     </div>
-                    <div class="app-feature__index">13 / 20</div>
+                    <div class="app-feature__index">14 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your Jellycats, on a cosy cubby wall."</p>
@@ -1044,7 +1097,7 @@
                         <div class="app-feature__name">Kudos Cards</div>
                         <div class="app-feature__platform">Android · Team Rewards</div>
                     </div>
-                    <div class="app-feature__index">14 / 20</div>
+                    <div class="app-feature__index">15 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Get things done. Collect the cards."</p>
@@ -1054,10 +1107,10 @@
                 </p>
 
                 <div class="gallery">
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/kudoscards/screenshot_cards.png" alt="A silver performance card in the wallet with lifetime points and progress to gold"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/kudoscards/screenshot_reveal.png" alt="A new silver card flipping into the wallet"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/kudoscards/screenshot_board.png" alt="The team task board showing tasks ready for action"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/kudoscards/screenshot_perks.png" alt="Perks for each card, ready to redeem"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/kudoscards/store_board.jpg" alt="Tasks on one board, from new request to done"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/kudoscards/store_task.jpg" alt="A task with its priority, points and milestone"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/kudoscards/store_perks.jpg" alt="Perks your team sets for each card"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/kudoscards/store_leaderboard.jpg" alt="The team leaderboard and recent points"></div>
                 </div>
 
                 <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
@@ -1087,7 +1140,7 @@
                         <div class="app-feature__name">Epafi</div>
                         <div class="app-feature__platform">Android · Keep in Touch</div>
                     </div>
-                    <div class="app-feature__index">15 / 20</div>
+                    <div class="app-feature__index">16 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"A kind little nudge to keep in touch."</p>
@@ -1097,10 +1150,10 @@
                 </p>
 
                 <div class="gallery">
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/epafi/screenshot_home.png" alt="The home screen showing who might like a hello and upcoming birthdays"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/epafi/screenshot_say_hello.png" alt="Saying hello with one tap: call, text or log a catch-up"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/epafi/screenshot_person.png" alt="A person's page with their circle, birthday, notes and catch-ups"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/epafi/screenshot_widget.png" alt="The home screen widget listing people worth a hello"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/epafi/store_home.jpg" alt="Who might like a hello today"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/epafi/store_hello.jpg" alt="One tap to call, text, WhatsApp or Signal"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/epafi/store_notes.jpg" alt="A person's notes and catch-up history"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/epafi/store_circles.jpg" alt="Filtering by circle, like Family"></div>
                 </div>
 
                 <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
@@ -1110,7 +1163,7 @@
                     <div class="feature-item"><span class="feature-item__dot"></span><p>A daily nudge with "Caught up" and "Later this week" right on the notification</p></div>
                     <div class="feature-item"><span class="feature-item__dot"></span><p>Birthdays from your contacts, reminded three days before and on the day</p></div>
                     <div class="feature-item"><span class="feature-item__dot"></span><p>A home screen widget and a backup file you can lock with a passphrase</p></div>
-                    <div class="feature-item"><span class="feature-item__dot"></span><p>Completely free. No ads, no account, and no internet access, so your team's details stay on your phone</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Completely free. No ads, no account, and no internet access, so the people you add and your notes stay on your phone</p></div>
                 </div>
 
                 <div class="app-feature__cta-row">
@@ -1130,7 +1183,7 @@
                         <div class="app-feature__name">Shelfie</div>
                         <div class="app-feature__platform">Android · Book Tracker</div>
                     </div>
-                    <div class="app-feature__index">16 / 20</div>
+                    <div class="app-feature__index">17 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Your bookshelf, on your phone."</p>
@@ -1140,10 +1193,10 @@
                 </p>
 
                 <div class="gallery">
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shelfie/screenshot_shelf.png" alt="A classic wooden bookcase filled with scanned books"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shelfie/screenshot_detail.png" alt="A book taken down from the shelf, showing its cover and reading status"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shelfie/screenshot_library.png" alt="The library bookcase style with a rolling ladder"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shelfie/screenshot_covers.png" alt="Picking a different cover from other editions of the same book"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shelfie/store_shelf.jpg" alt="A classic wooden bookcase on your phone"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shelfie/store_detail.jpg" alt="A book's cover, reading status and notes"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shelfie/store_library.jpg" alt="The library bookcase with a rolling ladder"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shelfie/store_styles.jpg" alt="Choosing between the four bookcase styles"></div>
                 </div>
 
                 <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
@@ -1173,7 +1226,7 @@
                         <div class="app-feature__name">Chockablock</div>
                         <div class="app-feature__platform">Android · Relaxing Block Puzzle</div>
                     </div>
-                    <div class="app-feature__index">17 / 20</div>
+                    <div class="app-feature__index">18 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"A calm block puzzle with no timer, five modes and offline play."</p>
@@ -1183,9 +1236,10 @@
                 </p>
 
                 <div class="gallery">
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/chockablock/screenshot_home.png" alt="The home screen with the Classic, Daily, Zen, Big Board and Puzzles mode cards"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/chockablock/screenshot_zen.png" alt="Zen mode mid-game with the power-up bar"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/chockablock/screenshot_puzzle.png" alt="A Puzzles level with gold targets to clear"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/chockablock/store_home.jpg" alt="Chockablock home screen with five ways to play"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/chockablock/store_zen.jpg" alt="Zen mode, endless play with power-ups"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/chockablock/store_puzzle.jpg" alt="One of the 60 puzzle levels"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/chockablock/store_rewards.jpg" alt="Daily rewards and a play streak"></div>
                 </div>
 
                 <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
@@ -1215,7 +1269,7 @@
                         <div class="app-feature__name">Decision Spinner</div>
                         <div class="app-feature__platform">Android · Royal Edition</div>
                     </div>
-                    <div class="app-feature__index">18 / 20</div>
+                    <div class="app-feature__index">19 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"The game-show wheel for everyday choices."</p>
@@ -1225,9 +1279,10 @@
                 </p>
 
                 <div class="gallery">
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/decision-spinner/screenshot_winner.png" alt="Winner moment with confetti"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/decision-spinner/screenshot_themes.png" alt="Theme picker"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/decision-spinner/screenshot_roulette.png" alt="Roulette wheel theme"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/decision-spinner/store_spin.jpg" alt="The Game Show wheel landing on a winner"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/decision-spinner/store_weights.jpg" alt="Weighting the odds for each option"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/decision-spinner/store_themes.jpg" alt="Choosing one of six wheel themes"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/decision-spinner/store_history.jpg" alt="History of recent winners"></div>
                 </div>
 
                 <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
@@ -1257,7 +1312,7 @@
                         <div class="app-feature__name">ShrinkRay</div>
                         <div class="app-feature__platform">Android · On-device AI</div>
                     </div>
-                    <div class="app-feature__index">19 / 20</div>
+                    <div class="app-feature__index">20 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"Big tasks, shrunk down to doable."</p>
@@ -1267,15 +1322,17 @@
                 </p>
 
                 <div class="gallery">
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shrinkray/screenshot_welcome.png" alt="ShrinkRay welcome screen"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shrinkray/screenshot_ask.png" alt="Typing a task into ShrinkRay"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shrinkray/screenshot_result.png" alt="A task broken into clear steps"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shrinkray/store_home.jpg" alt="Typing a task into ShrinkRay"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shrinkray/store_shrinking.jpg" alt="ShrinkRay zapping the task down"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shrinkray/store_steps.jpg" alt="A weekend camping trip broken into steps"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/shrinkray/store_themes.jpg" alt="Dark mode and theme settings"></div>
                 </div>
 
                 <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
                 <div class="features-grid">
                     <div class="feature-item feature-item--mint"><span class="feature-item__dot"></span><p>Handles anything from big projects to small daily chores</p></div>
                     <div class="feature-item feature-item--mint"><span class="feature-item__dot"></span><p>Tap any step to break it down even smaller</p></div>
+                    <div class="feature-item feature-item--mint"><span class="feature-item__dot"></span><p>Save your breakdowns, tick steps off and pick up where you left off</p></div>
                     <div class="feature-item feature-item--mint"><span class="feature-item__dot"></span><p>Runs fully on your phone, private and offline</p></div>
                     <div class="feature-item feature-item--mint"><span class="feature-item__dot"></span><p>Free breakdowns daily, optional one-time Pro unlock, no subscription</p></div>
                     <div class="feature-item feature-item--mint"><span class="feature-item__dot"></span><p>Built-in content safety filters</p></div>
@@ -1299,31 +1356,31 @@
                         <div class="app-feature__name">Trivia Together</div>
                         <div class="app-feature__platform">Android · Trivia Duels</div>
                     </div>
-                    <div class="app-feature__index">20 / 20</div>
+                    <div class="app-feature__index">21 / 21</div>
                 </div>
 
                 <p class="app-feature__tagline">"The 1-v-1 trivia duel you play on your own time."</p>
 
                 <p class="app-feature__desc">
-                    Trivia night doesn't have to mean everyone online at the same time. Trivia Together is a trivia game to play with friends: a head-to-head quiz duel you play on your own schedule. Spin the wheel for a category, answer your questions, then pass the turn to your opponent, whether that's a random rival or a friend you've challenged with a code.
+                    Trivia night doesn't have to mean everyone online at the same time. Trivia Together is a trivia game to play with friends: a head-to-head quiz duel on a gameshow stage, played on your own schedule. Spin the wheel for a category, beat the 20 second clock on each question, then pass the turn to your opponent, whether that's a random rival or a friend you've challenged with a code or a link.
                 </p>
 
                 <div class="gallery">
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/trivia-together/screenshot_wheel.png" alt="Spinning the category wheel in a match"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/trivia-together/screenshot_matches.png" alt="Finding an opponent or inviting a friend by code"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/trivia-together/screenshot_awards.png" alt="Achievements earned as you play"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/trivia-together/screenshot_shop.png" alt="Spending coins on power-ups in the shop"></div>
-                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/trivia-together/screenshot_profile.png" alt="Profile screen with level and match stats"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/trivia-together/store_spin.jpg" alt="Spinning the wheel on the gameshow stage"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/trivia-together/store_clock.jpg" alt="Answering a question against the clock"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/trivia-together/store_home.jpg" alt="Home screen with a daily question and suggested opponents"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/trivia-together/store_leaderboard.jpg" alt="The global leaderboard"></div>
+                    <div class="gallery-shot"><img loading="lazy" decoding="async" src="assets/trivia-together/store_shop.jpg" alt="Spending coins on power-ups in the shop"></div>
                 </div>
 
                 <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; margin-bottom: 18px; color: var(--text-mute); letter-spacing: 0.02em;">Inside the build</h3>
                 <div class="features-grid">
-                    <div class="feature-item"><span class="feature-item__dot"></span><p>Asynchronous 1-v-1 duels: take your turn whenever it suits you, no waiting on your opponent</p></div>
-                    <div class="feature-item"><span class="feature-item__dot"></span><p>Spin the wheel across six categories: Science, History, Sport, Geography, Entertainment, and more</p></div>
-                    <div class="feature-item"><span class="feature-item__dot"></span><p>Earn coins and unlock achievements: win streaks, perfect matches, category mastery</p></div>
-                    <div class="feature-item"><span class="feature-item__dot"></span><p>Spend coins in the shop on power-ups like Extra Time, 50/50, and Skip</p></div>
-                    <div class="feature-item"><span class="feature-item__dot"></span><p>Track your level and stats, then climb the global leaderboard</p></div>
-                    <div class="feature-item"><span class="feature-item__dot"></span><p>Solo practice works fully offline, no sign-in required</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Take it in turns: 20 seconds a question and 48 hours to play your turn, the same rules for everyone</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Spin the wheel across Science, History, Sport, Geography, Entertainment and more</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>48 achievements across bronze, silver and gold, from first wins and streaks to category mastery</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Spend coins on power-ups like Extra Time, 50/50 and Skip, or on characters and animated avatar frames</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Climb the global leaderboard and track your level, category strengths and win/loss record</p></div>
+                    <div class="feature-item"><span class="feature-item__dot"></span><p>Solo practice works offline with no sign-in, so it doubles as an offline quiz game. Sign in with Google to play online</p></div>
                 </div>
 
                 <div class="app-feature__cta-row">
