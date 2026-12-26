@@ -53,6 +53,9 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}
   var store = 'https://play.google.com/store/apps/details?id=com.tristonia.kozi&referrer=' + encodeURIComponent('invite=' + token);
   $('get').href = store;
   var android = /android/i.test(navigator.userAgent);
+  // One more visit in the day's totals: which kind of device, and nothing about who.
+  var on = android ? 'android' : /iphone|ipad|ipod/i.test(navigator.userAgent) || (/mac/i.test(navigator.platform) && navigator.maxTouchPoints > 1) ? 'ios' : 'other';
+  try { if (navigator.sendBeacon) navigator.sendBeacon('https://europe-west1-kozi-biriba.cloudfunctions.net/linkSeen', token + ' ' + on); } catch (e) {}
   // Opens the app when it is there, and Google Play when it is not.
   $('sit').href = android
     ? 'intent://tristonia.com/biriba/join/?i=' + token + '#Intent;scheme=https;package=com.tristonia.kozi;S.browser_fallback_url=' + encodeURIComponent(store) + ';end'
