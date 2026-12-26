@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biriba Online · Μπιρίμπα Online</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Έλα στο τραπέζι μου · Come and play Biriba">
+<meta property="og:description" content="Μπιρίμπα Online: πάτα και κάθεσαι στο τραπέζι. Tap to sit at the table.">
+<meta property="og:image" content="https://tristonia.com/assets/biriba/og-el.jpg">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;font-family:-apple-system,system-ui,Roboto,sans-serif;background:radial-gradient(circle at 50% 20%,#1B5F68,#0E3A41);color:#F7F3EC;text-align:center}
+main{max-width:420px;width:100%}
+img{width:104px;height:104px;border-radius:24px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+h1{font-family:Georgia,"Noto Serif",serif;font-size:1.9rem;margin:.9em 0 .3em;color:#E8B84A}
+p{line-height:1.5;margin:.6em 0;font-size:1.05rem}
+.small{font-size:.95rem;opacity:.85}
+a.b{display:block;margin:1.1em 0 .4em;padding:1em;border-radius:999px;font-weight:700;font-size:1.1rem;text-decoration:none}
+#sit{background:#E8B84A;color:#2B1D0E}
+#get{border:2px solid #E8B84A;color:#F7F3EC}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<img src="/assets/biriba/icon.png" alt="">
+<h1 id="t">There is a seat for you!</h1>
+<p id="s">A friend has invited you to play Biriba.</p>
+<div id="go">
+<a class="b" id="sit" href="https://play.google.com/store/apps/details?id=com.tristonia.kozi">Sit at the table</a>
+<p class="small" id="have"></p>
+<a class="b" id="get" href="https://play.google.com/store/apps/details?id=com.tristonia.kozi">Get the game</a>
+<p class="small" id="free"></p>
+</div>
+<p id="note" hidden></p>
+</main>
+<script>
+(function () {
+  var W = {"el": ["Σε περιμένουν στο τραπέζι!", "Ένας φίλος σε κάλεσε για μπιρίμπα.", "Κάθισε στο τραπέζι", "Κατέβασε το παιχνίδι", "Δωρεάν στο Google Play. Μετά την εγκατάσταση, άνοιξέ το και κάθεσαι κατευθείαν στο τραπέζι.", "Το έχεις ήδη; Πάτα «Κάθισε στο τραπέζι».", "Το παιχνίδι είναι για κινητά και τάμπλετ Android. Άνοιξε τον σύνδεσμο από εκεί.", "Ο σύνδεσμος δεν είναι ολόκληρος. Ζήτα από τον φίλο σου να τον ξαναστείλει."], "en": ["There is a seat for you!", "A friend has invited you to play Biriba.", "Sit at the table", "Get the game", "Free on Google Play. Once it is installed, open it and you go straight to the table.", "Already have it? Tap “Sit at the table”.", "The game is for Android phones and tablets. Open this link on one of those.", "This link is incomplete. Ask your friend to send it again."], "de": ["Ein Platz ist für dich frei!", "Ein Freund lädt dich zu Biriba ein.", "An den Tisch setzen", "Spiel holen", "Kostenlos bei Google Play. Nach der Installation öffnen, und du sitzt direkt am Tisch.", "Schon installiert? Tippe auf „An den Tisch setzen“.", "Das Spiel läuft auf Android-Handys und -Tablets. Öffne den Link dort.", "Der Link ist unvollständig. Bitte deinen Freund, ihn noch einmal zu schicken."], "fr": ["Une place t’attend !", "Un ami t’invite à jouer à la Biriba.", "S’asseoir à la table", "Télécharger le jeu", "Gratuit sur Google Play. Une fois installé, ouvre-le : tu vas droit à la table.", "Tu l’as déjà ? Touche « S’asseoir à la table ».", "Le jeu est pour les téléphones et tablettes Android. Ouvre ce lien sur l’un d’eux.", "Ce lien est incomplet. Demande à ton ami de le renvoyer."], "es": ["¡Hay un sitio para ti!", "Un amigo te invita a jugar a la Biriba.", "Sentarse a la mesa", "Descargar el juego", "Gratis en Google Play. Cuando esté instalado, ábrelo y vas directo a la mesa.", "¿Ya lo tienes? Toca «Sentarse a la mesa».", "El juego es para móviles y tabletas Android. Abre este enlace en uno de ellos.", "El enlace está incompleto. Pide a tu amigo que lo envíe otra vez."], "it": ["C’è un posto per te!", "Un amico ti invita a giocare a Biriba.", "Siediti al tavolo", "Scarica il gioco", "Gratis su Google Play. Una volta installato, aprilo e vai dritto al tavolo.", "Ce l’hai già? Tocca «Siediti al tavolo».", "Il gioco è per telefoni e tablet Android. Apri questo link su uno di quelli.", "Il link è incompleto. Chiedi al tuo amico di mandarlo di nuovo."], "pt": ["Tem um lugar para você!", "Um amigo convidou você para jogar Biriba.", "Sentar à mesa", "Baixar o jogo", "Grátis no Google Play. Depois de instalar, abra e você vai direto para a mesa.", "Já tem o jogo? Toque em “Sentar à mesa”.", "O jogo é para celulares e tablets Android. Abra este link em um deles.", "O link está incompleto. Peça ao seu amigo para enviar de novo."], "ru": ["Для тебя есть место!", "Друг зовёт тебя сыграть в бирибу.", "Сесть за стол", "Скачать игру", "Бесплатно в Google Play. После установки открой игру и сразу попадёшь за стол.", "Уже установлена? Нажми «Сесть за стол».", "Игра для телефонов и планшетов Android. Открой ссылку на одном из них.", "Ссылка неполная. Попроси друга прислать её ещё раз."], "tr": ["Senin için yer var!", "Bir arkadaşın seni Biriba oynamaya çağırıyor.", "Masaya otur", "Oyunu indir", "Google Play’de ücretsiz. Kurulunca aç, doğrudan masaya gidersin.", "Zaten var mı? “Masaya otur”a dokun.", "Oyun Android telefon ve tabletler için. Bağlantıyı onlardan birinde aç.", "Bağlantı eksik. Arkadaşından yeniden göndermesini iste."]};
+  var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+  var l = 'en';
+  for (var i = 0; i < langs.length; i++) { var k = langs[i].slice(0, 2).toLowerCase(); if (W[k]) { l = k; break; } }
+  var w = W[l], $ = function (id) { return document.getElementById(id); };
+  document.documentElement.lang = l;
+  $('t').textContent = w[0]; $('s').textContent = w[1]; $('sit').textContent = w[2]; $('get').textContent = w[3];
+  $('free').textContent = w[4]; $('have').textContent = w[5];
+  var token = (new URLSearchParams(location.search).get('i') || '').toUpperCase();
+  if (!/^[A-Z0-9]{10}$/.test(token)) { $('go').hidden = true; $('note').hidden = false; $('note').textContent = w[7]; return; }
+  // Google Play hands `referrer` to the app at its first start, so the invitation survives the install.
+  var store = 'https://play.google.com/store/apps/details?id=com.tristonia.kozi&referrer=' + encodeURIComponent('invite=' + token);
+  $('get').href = store;
+  var android = /android/i.test(navigator.userAgent);
+  // Opens the app when it is there, and Google Play when it is not.
+  $('sit').href = android
+    ? 'intent://tristonia.com/biriba/join/?i=' + token + '#Intent;scheme=https;package=com.tristonia.kozi;S.browser_fallback_url=' + encodeURIComponent(store) + ';end'
+    : store;
+  if (!android) { $('sit').hidden = true; $('sit').style.display = 'none'; $('have').hidden = true; $('free').textContent = w[6]; }
+})();
+</script>
+</body>
+</html>

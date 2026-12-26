@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tristonia.kozi",
+      "sha256_cert_fingerprints": [
+        "6E:7C:57:E4:E9:3E:85:90:C3:AA:95:93:60:3A:A7:76:47:7A:BC:0F:D4:49:01:EC:03:90:2F:2B:9E:B9:25:27",
+        "3E:9B:56:22:27:D3:14:A0:23:D1:E1:47:B4:2B:E4:7C:9B:00:2F:EE:04:D7:6E:42:5E:F5:C1:FE:E6:DF:6F:94"
+      ]
+    }
+  }
+]
