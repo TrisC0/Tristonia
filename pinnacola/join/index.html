@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinnacola</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Vieni al mio tavolo · Come and play Pinnacola">
+<meta property="og:description" content="Pinnacola online: tocca e ti siedi al tavolo. Tap to sit at the table.">
+<meta property="og:image" content="https://tristonia.com/assets/pinnacola/og.jpg">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;font-family:-apple-system,system-ui,Roboto,sans-serif;background:radial-gradient(circle at 50% 20%,#2F5D3A,#16301E);color:#F7F3EC;text-align:center}
+main{max-width:420px;width:100%}
+img{width:104px;height:104px;border-radius:24px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+h1{font-family:Georgia,"Noto Serif",serif;font-size:1.9rem;margin:.9em 0 .3em;color:#E3B04B}
+p{line-height:1.5;margin:.6em 0;font-size:1.05rem}
+.small{font-size:.95rem;opacity:.85}
+a.b{display:block;margin:1.1em 0 .4em;padding:1em;border-radius:999px;font-weight:700;font-size:1.1rem;text-decoration:none}
+#sit{background:#E3B04B;color:#2B1D0E}
+#get{border:2px solid #E3B04B;color:#F7F3EC}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<img src="/assets/pinnacola/icon.png" alt="">
+<h1 id="t">There is a seat for you!</h1>
+<p id="s">A friend has invited you to play Pinnacola.</p>
+<div id="go">
+<a class="b" id="sit" href="https://play.google.com/store/apps/details?id=com.tristonia.pinnacola">Sit at the table</a>
+<p class="small" id="have"></p>
+<a class="b" id="get" href="https://play.google.com/store/apps/details?id=com.tristonia.pinnacola">Get the game</a>
+<p class="small" id="free"></p>
+</div>
+<p id="note" hidden></p>
+</main>
+<script>
+(function () {
+  var W = {"it": ["C’è un posto per te!", "Un amico ti invita a giocare a Pinnacola.", "Siediti al tavolo", "Scarica il gioco", "Gratis su Google Play. Una volta installato, aprilo e vai dritto al tavolo.", "Ce l’hai già? Tocca «Siediti al tavolo».", "Il gioco è per telefoni e tablet Android. Apri questo link su uno di quelli.", "Il link è incompleto. Chiedi al tuo amico di mandarlo di nuovo."], "en": ["There is a seat for you!", "A friend has invited you to play Pinnacola.", "Sit at the table", "Get the game", "Free on Google Play. Once it is installed, open it and you go straight to the table.", "Already have it? Tap “Sit at the table”.", "The game is for Android phones and tablets. Open this link on one of those.", "This link is incomplete. Ask your friend to send it again."]};
+  var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+  var l = 'en';
+  for (var i = 0; i < langs.length; i++) { var k = langs[i].slice(0, 2).toLowerCase(); if (W[k]) { l = k; break; } }
+  var w = W[l], $ = function (id) { return document.getElementById(id); };
+  document.documentElement.lang = l;
+  $('t').textContent = w[0]; $('s').textContent = w[1]; $('sit').textContent = w[2]; $('get').textContent = w[3];
+  $('free').textContent = w[4]; $('have').textContent = w[5];
+  var token = (new URLSearchParams(location.search).get('i') || '').toUpperCase();
+  if (!/^[A-Z0-9]{10}$/.test(token)) { $('go').hidden = true; $('note').hidden = false; $('note').textContent = w[7]; return; }
+  // Google Play hands `referrer` to the app at its first start, so the invitation survives the install.
+  var store = 'https://play.google.com/store/apps/details?id=com.tristonia.pinnacola&referrer=' + encodeURIComponent('invite=' + token);
+  $('get').href = store;
+  var android = /android/i.test(navigator.userAgent);
+  // One more visit in the day's totals: which kind of device, and nothing about who.
+  var on = android ? 'android' : /iphone|ipad|ipod/i.test(navigator.userAgent) || (/mac/i.test(navigator.platform) && navigator.maxTouchPoints > 1) ? 'ios' : 'other';
+  try { if (navigator.sendBeacon) navigator.sendBeacon('https://europe-west1-tristonia-pinnacola.cloudfunctions.net/linkSeen', token + ' ' + on); } catch (e) {}
+  // Opens the app when it is there, and Google Play when it is not.
+  $('sit').href = android
+    ? 'intent://tristonia.com/pinnacola/join/?i=' + token + '#Intent;scheme=https;package=com.tristonia.pinnacola;S.browser_fallback_url=' + encodeURIComponent(store) + ';end'
+    : store;
+  if (!android) { $('sit').hidden = true; $('sit').style.display = 'none'; $('have').hidden = true; $('free').textContent = w[6]; }
+})();
+</script>
+</body>
+</html>

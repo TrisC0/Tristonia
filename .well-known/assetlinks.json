@@ -26,5 +26,18 @@
         "CC:04:90:2B:CC:12:B1:FE:C1:EE:A7:C3:CB:CA:0B:F5:E6:59:17:0B:41:1E:33:CB:9D:05:89:F5:25:61:FC:1D"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tristonia.pinnacola",
+      "sha256_cert_fingerprints": [
+        "F1:0D:68:4B:CE:C2:17:B6:8A:79:96:50:24:0F:66:53:DE:70:04:22:3C:6A:AE:A4:23:47:16:D6:5C:32:22:30",
+        "70:F2:95:66:C7:7A:3E:FE:C2:20:4B:73:AE:3E:88:CC:DA:F4:BB:92:61:8D:89:91:4B:DE:49:66:32:6D:42:AD"
+      ]
+    }
   }
 ]
