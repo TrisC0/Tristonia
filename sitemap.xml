@@ -132,4 +132,22 @@
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
+    <url>
+        <loc>https://tristonia.com/pencil.html</loc>
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://tristonia.com/pencil-privacy-policy.html</loc>
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+    <url>
+        <loc>https://tristonia.com/pencil-delete-data.html</loc>
+        <lastmod>2027-01-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
 </urlset>

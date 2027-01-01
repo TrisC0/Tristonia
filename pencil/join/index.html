@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a game of Pencil &amp; Paper</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Come and play me at Pencil &amp; Paper">
+<meta property="og:description" content="Quick 2 player games. Tap to join my game.">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;font-family:"Comic Sans MS","Chalkboard SE",system-ui,sans-serif;color:#232B4A;text-align:center;
+background:#FDFDFB linear-gradient(#D5E4F2 1px,transparent 1px) 0 0/24px 24px;background-image:linear-gradient(#D5E4F2 1px,transparent 1px),linear-gradient(90deg,#D5E4F2 1px,transparent 1px)}
+main{max-width:420px;width:100%}
+img{width:170px;height:auto}
+h1{font-size:1.8rem;margin:.5em 0 .3em}
+p{line-height:1.5;margin:.6em 0;font-size:1.05rem}
+.small{font-size:.95rem;color:#4F5876}
+#code{font-weight:700;letter-spacing:.15em}
+a.b{display:block;margin:1.1em 0 .4em;padding:.9em;border:2.5px solid #232B4A;border-radius:14px 18px 12px 20px;box-shadow:4px 5px 0 #232B4A;font-weight:700;font-size:1.2rem;text-decoration:none;color:#232B4A}
+#join{background:#FFDC3D}
+#get{background:#fff}
+a:focus-visible{outline:3px solid #2456C8;outline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+<img src="rivals.webp" alt="">
+<h1>Your friend wants a game!</h1>
+<div id="go" hidden>
+<p>It's Pencil &amp; Paper: quick games for two.</p>
+<div id="android">
+<a class="b" id="join">Join the game</a>
+<p class="small">Already have it? This takes you straight there.</p>
+<a class="b" id="get">Get it on Google Play</a>
+<p class="small">Free. Open it once it's installed and you'll land in your friend's game.</p>
+</div>
+<p id="other" hidden>The game is for Android phones and tablets. Open this link on one of those.</p>
+<p class="small">Your friend's code: <span id="code"></span></p>
+</div>
+<p id="broken">This link isn't complete. Ask your friend to send it again.</p>
+</main>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var code = (new URLSearchParams(location.search).get('c') || '').toUpperCase();
+  if (!/^[A-HJ-NP-Z2-9]{6}$/.test(code)) return;
+  $('broken').hidden = true;
+  $('go').hidden = false;
+  $('code').textContent = code;
+  // Google Play hands `referrer` to the app when it first starts, so the invite survives the install.
+  var store = 'https://play.google.com/store/apps/details?id=com.tristonia.pencilandpaper&referrer=' + encodeURIComponent('invite=' + code);
+  $('get').href = store;
+  // Opens the app when it is there, and Google Play when it isn't.
+  $('join').href = 'intent://tristonia.com/pencil/join/?c=' + code + '#Intent;scheme=https;package=com.tristonia.pencilandpaper;S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
+  if (!/android/i.test(navigator.userAgent)) { $('android').hidden = true; $('other').hidden = false; }
+})();
+</script>
+</body>
+</html>
